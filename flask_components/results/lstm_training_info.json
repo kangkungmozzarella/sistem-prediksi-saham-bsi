@@ -1,0 +1,15 @@
+{
+  "epochs_run": 22,
+  "training_time_seconds": 15.187625885009766,
+  "final_train_loss": 0.0037851285440741447,
+  "final_val_loss": 0.002917270641773939,
+  "best_hyperparameters": {
+    "hidden1": 64,
+    "hidden2": 128,
+    "dropout1": 0.2,
+    "dropout2": 0.30000000000000004,
+    "lr": 0.001,
+    "batch_size": 16
+  },
+  "framework": "PyTorch"
+}

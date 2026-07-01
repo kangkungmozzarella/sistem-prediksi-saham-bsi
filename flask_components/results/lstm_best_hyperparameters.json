@@ -1,0 +1,8 @@
+{
+  "hidden1": 64,
+  "hidden2": 128,
+  "dropout1": 0.2,
+  "dropout2": 0.30000000000000004,
+  "lr": 0.001,
+  "batch_size": 16
+}

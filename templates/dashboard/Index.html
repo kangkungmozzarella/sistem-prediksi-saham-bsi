@@ -1,0 +1,959 @@
+{% extends "layouts/main_layout.html" %}
+
+{% block title %}Dashboard - Prediksi Saham BRIS{% endblock %}
+
+{% block extra_css %}
+<style>
+    :root {
+        --lstm-color:    #1565C0;
+        --prophet-color: #2E7D32;
+        --orange-color:  #FF9800;
+        --danger-color:  #F44336;
+    }
+
+    /* ── WIDGET CARDS ── */
+    .widget-card {
+        border-radius: 18px;
+        border: none;
+        color: white;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .widget-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+    }
+
+    .widget-card::before {
+        content: '';
+        position: absolute;
+        top: 0; right: 0;
+        width: 110px; height: 110px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transform: translate(35px, -35px);
+    }
+
+    .widget-card::after {
+        content: '';
+        position: absolute;
+        bottom: -20px; left: -20px;
+        width: 80px; height: 80px;
+        background: rgba(255,255,255,0.06);
+        border-radius: 50%;
+    }
+
+    .wc-blue    { background: linear-gradient(135deg, #1565C0, #0D47A1); }
+    .wc-lstm    { background: linear-gradient(135deg, #1565C0, #1976D2); }
+    .wc-prophet { background: linear-gradient(135deg, #2E7D32, #43A047); }
+    .wc-orange  { background: linear-gradient(135deg, #E65100, #FF9800); }
+    .wc-dark    { background: linear-gradient(135deg, #263238, #37474F); }
+
+    .widget-icon {
+        width: 52px; height: 52px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 14px;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.6rem;
+        flex-shrink: 0;
+    }
+
+    .widget-label {
+        font-size: 0.8rem;
+        opacity: 0.85;
+        margin-bottom: 4px;
+    }
+
+    .widget-value {
+        font-size: 1.9rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 2px;
+    }
+
+    .widget-sub {
+        font-size: 0.75rem;
+        opacity: 0.7;
+    }
+
+    /* ── SECTION HEADER ── */
+    .section-header {
+        border-left: 4px solid var(--lstm-color);
+        padding-left: 14px;
+        margin-bottom: 20px;
+    }
+
+    .section-header h5 {
+        font-weight: 700;
+        color: #0D1B2A;
+        margin-bottom: 2px;
+    }
+
+    .section-header p {
+        color: #6c757d;
+        font-size: 0.83rem;
+        margin: 0;
+    }
+
+    /* ── CARD ── */
+    .card {
+        border-radius: 16px;
+        border: none;
+        box-shadow: 0 4px 16px rgba(21,101,192,0.08);
+        transition: all 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 28px rgba(21,101,192,0.13);
+    }
+
+    /* ── CHART IFRAME ── */
+    .chart-iframe {
+        width: 100%;
+        border: none;
+        border-radius: 12px;
+        display: block;
+    }
+
+    .chart-placeholder {
+        background: #f8f9ff;
+        border: 2px dashed #BBDEFB;
+        border-radius: 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #90a4c8;
+        font-size: 0.88rem;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .chart-placeholder i {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        opacity: 0.5;
+    }
+
+    /* ── TABEL ── */
+    .table thead th {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border: none;
+        font-weight: 600;
+        font-size: 0.83rem;
+        text-align: center;
+        vertical-align: middle;
+        padding: 12px 10px;
+    }
+
+    .table tbody td {
+        text-align: center;
+        vertical-align: middle;
+        font-size: 0.88rem;
+        padding: 10px;
+    }
+
+    .table tbody tr:hover { background: rgba(21,101,192,0.04); }
+
+    /* ── BADGE METODE ── */
+    .method-badge {
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        display: inline-block;
+    }
+
+    .badge-lstm {
+        background: rgba(21,101,192,0.12);
+        color: #1565C0;
+        border: 1px solid rgba(21,101,192,0.25);
+    }
+
+    .badge-prophet {
+        background: rgba(46,125,50,0.12);
+        color: #2E7D32;
+        border: 1px solid rgba(46,125,50,0.25);
+    }
+
+    /* ── MAPE BADGE ── */
+    .mape-good {
+        background: rgba(76,175,80,0.12);
+        color: #2E7D32;
+        border: 1px solid rgba(76,175,80,0.3);
+        border-radius: 10px;
+        padding: 3px 9px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        display: inline-block;
+    }
+
+    .mape-fair {
+        background: rgba(255,152,0,0.12);
+        color: #E65100;
+        border: 1px solid rgba(255,152,0,0.3);
+        border-radius: 10px;
+        padding: 3px 9px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        display: inline-block;
+    }
+
+    .mape-poor {
+        background: rgba(244,67,54,0.12);
+        color: #C62828;
+        border: 1px solid rgba(244,67,54,0.3);
+        border-radius: 10px;
+        padding: 3px 9px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        display: inline-block;
+    }
+
+    /* ── STATUS ITEM ── */
+    .status-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f4ff;
+        font-size: 0.83rem;
+    }
+
+    .status-item:last-child { border-bottom: none; }
+
+    .status-dot {
+        width: 8px; height: 8px;
+        border-radius: 50%;
+        display: inline-block;
+        margin-right: 6px;
+    }
+
+    .dot-ok  { background: #4CAF50; }
+    .dot-err { background: #F44336; }
+
+    /* ── HP ITEM ── */
+    .hp-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 7px 0;
+        border-bottom: 1px solid #f0f4ff;
+        font-size: 0.82rem;
+    }
+
+    .hp-item:last-child { border-bottom: none; }
+    .hp-item .label { color: #6c757d; }
+    .hp-item .value { font-weight: 700; color: #0D1B2A; }
+
+    /* ── INFO BOX ── */
+    .info-box {
+        background: rgba(21,101,192,0.05);
+        border: 1px solid rgba(21,101,192,0.15);
+        border-left: 4px solid #1565C0;
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-size: 0.83rem;
+        color: #1565C0;
+    }
+
+    /* ── ANIMASI ── */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(25px); }
+        to   { opacity: 1; transform: translateY(0);    }
+    }
+
+    .anim-1 { animation: fadeInUp 0.5s ease-out 0.1s both; }
+    .anim-2 { animation: fadeInUp 0.5s ease-out 0.2s both; }
+    .anim-3 { animation: fadeInUp 0.5s ease-out 0.3s both; }
+    .anim-4 { animation: fadeInUp 0.5s ease-out 0.4s both; }
+    .anim-5 { animation: fadeInUp 0.5s ease-out 0.5s both; }
+    .anim-6 { animation: fadeInUp 0.5s ease-out 0.6s both; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+        .widget-value { font-size: 1.5rem; }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="p-24">
+
+    <!-- ══════════════════════════════════════
+         WELCOME HEADER
+    ══════════════════════════════════════ -->
+    <div class="card mb-24 anim-1">
+        <div class="card-body py-20 px-24">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-12">
+                <div>
+                    <h4 class="fw-bold mb-1">
+                        Selamat datang, {{ session.get('username', 'Admin') }}!
+                    </h4>
+                    <p class="text-muted mb-0" style="font-size:0.88rem">
+                        Dashboard Prediksi Harga Saham Bank Syariah Indonesia (BRIS) —
+                        Perbandingan LSTM vs Prophet &nbsp;·&nbsp; Data 2021–2025
+                    </p>
+                </div>
+                <div class="d-flex gap-8 flex-wrap">
+                    <span class="method-badge badge-lstm">
+                        <i class="ph ph-brain me-1"></i>LSTM · PyTorch
+                    </span>
+                    <span class="method-badge badge-prophet">
+                        <i class="ph ph-trend-up me-1"></i>Prophet · Meta
+                    </span>
+                    {% if data_status.is_complete %}
+                        <span class="mape-good">
+                            <i class="ph ph-check-circle me-1"></i>Data Lengkap
+                        </span>
+                    {% else %}
+                        <span class="mape-fair">
+                            <i class="ph ph-warning me-1"></i>
+                            {{ data_status.available }}/{{ data_status.total }} File
+                        </span>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         WIDGET CARDS — BARIS 1
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+
+        <div class="col-xxl-3 col-sm-6 anim-1">
+            <div class="card widget-card wc-blue p-20">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="widget-label mb-1">Total Data</p>
+                        <div class="widget-value">
+                            {{ dataset_info.total_rows if dataset_info and dataset_info.total_rows != '-' else '–' }}
+                        </div>
+                        <p class="widget-sub">Hari perdagangan · 2021–2025</p>
+                    </div>
+                    <div class="widget-icon"><i class="ph ph-database"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xxl-3 col-sm-6 anim-2">
+            <div class="card widget-card wc-lstm p-20">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="widget-label mb-1">Data Training</p>
+                        <div class="widget-value">
+                            {{ splitting_info.train_size if splitting_info and splitting_info.train_size != '-' else '–' }}
+                        </div>
+                        <p class="widget-sub">
+                            80% ·
+                            {% if splitting_info and splitting_info.train_period and splitting_info.train_period.start != '-' %}
+                                {{ splitting_info.train_period.start }} s/d {{ splitting_info.train_period.end }}
+                            {% else %}–{% endif %}
+                        </p>
+                    </div>
+                    <div class="widget-icon"><i class="ph ph-brain"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xxl-3 col-sm-6 anim-3">
+            <div class="card widget-card wc-orange p-20">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="widget-label mb-1">Data Testing</p>
+                        <div class="widget-value">
+                            {{ splitting_info.test_size if splitting_info and splitting_info.test_size != '-' else '–' }}
+                        </div>
+                        <p class="widget-sub">
+                            20% ·
+                            {% if splitting_info and splitting_info.test_period and splitting_info.test_period.start != '-' %}
+                                {{ splitting_info.test_period.start }} s/d {{ splitting_info.test_period.end }}
+                            {% else %}–{% endif %}
+                        </p>
+                    </div>
+                    <div class="widget-icon"><i class="ph ph-test-tube"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xxl-3 col-sm-6 anim-4">
+            <div class="card widget-card wc-prophet p-20">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="widget-label mb-1">Metode Terbaik</p>
+                        <div class="widget-value" style="font-size:1.5rem">
+                            {{ comparison.best_method if comparison and comparison.best_method != '-' else '–' }}
+                        </div>
+                        <p class="widget-sub">Berdasarkan MAPE testing</p>
+                    </div>
+                    <div class="widget-icon"><i class="ph ph-trophy"></i></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         WIDGET CARDS — BARIS 2: METRIK & HP
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+
+        <!-- Metrik LSTM -->
+        <div class="col-xxl-3 col-sm-6 anim-1">
+            <div class="card p-20 h-100">
+                <div class="d-flex align-items-center gap-12 mb-12">
+                    <div style="width:40px;height:40px;background:rgba(21,101,192,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;">
+                        <i class="ph ph-brain" style="color:#1565C0;font-size:1.2rem"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-0" style="color:#1565C0">LSTM</h6>
+                        <p class="mb-0" style="font-size:0.75rem;color:#aaa">Testing Metrics</p>
+                    </div>
+                </div>
+                {% if lstm_eval and lstm_eval.testing_metrics %}
+                    {% set m = lstm_eval.testing_metrics %}
+                    <div class="hp-item">
+                        <span class="label">MAE</span>
+                        <span class="value">{% if m.mae != '-' %}{{ "%.2f"|format(m.mae) }}{% else %}–{% endif %}</span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">RMSE</span>
+                        <span class="value">{% if m.rmse != '-' %}{{ "%.2f"|format(m.rmse) }}{% else %}–{% endif %}</span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">MAPE</span>
+                        <span class="value">
+                            {% if m.mape != '-' %}
+                                <span class="{% if m.mape <= 10 %}mape-good{% elif m.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                    {{ "%.2f"|format(m.mape) }}%
+                                </span>
+                            {% else %}–{% endif %}
+                        </span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">Waktu Prediksi</span>
+                        <span class="value">
+                            {% if lstm_eval.prediction_time != '-' %}{{ "%.4f"|format(lstm_eval.prediction_time) }}s{% else %}–{% endif %}
+                        </span>
+                    </div>
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">
+                        Data belum tersedia. Jalankan notebook terlebih dahulu.
+                    </p>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Metrik Prophet -->
+        <div class="col-xxl-3 col-sm-6 anim-2">
+            <div class="card p-20 h-100">
+                <div class="d-flex align-items-center gap-12 mb-12">
+                    <div style="width:40px;height:40px;background:rgba(46,125,50,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;">
+                        <i class="ph ph-trend-up" style="color:#2E7D32;font-size:1.2rem"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-0" style="color:#2E7D32">Prophet</h6>
+                        <p class="mb-0" style="font-size:0.75rem;color:#aaa">Testing Metrics</p>
+                    </div>
+                </div>
+                {% if prophet_eval and prophet_eval.testing_metrics %}
+                    {% set m = prophet_eval.testing_metrics %}
+                    <div class="hp-item">
+                        <span class="label">MAE</span>
+                        <span class="value">{% if m.mae != '-' %}{{ "%.2f"|format(m.mae) }}{% else %}–{% endif %}</span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">RMSE</span>
+                        <span class="value">{% if m.rmse != '-' %}{{ "%.2f"|format(m.rmse) }}{% else %}–{% endif %}</span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">MAPE</span>
+                        <span class="value">
+                            {% if m.mape != '-' %}
+                                <span class="{% if m.mape <= 10 %}mape-good{% elif m.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                    {{ "%.2f"|format(m.mape) }}%
+                                </span>
+                            {% else %}–{% endif %}
+                        </span>
+                    </div>
+                    <div class="hp-item">
+                        <span class="label">Waktu Prediksi</span>
+                        <span class="value">
+                            {% if prophet_eval.prediction_time != '-' %}{{ "%.4f"|format(prophet_eval.prediction_time) }}s{% else %}–{% endif %}
+                        </span>
+                    </div>
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">
+                        Data belum tersedia. Jalankan notebook terlebih dahulu.
+                    </p>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- HP LSTM -->
+        <div class="col-xxl-3 col-sm-6 anim-3">
+            <div class="card p-20 h-100">
+                <div class="d-flex align-items-center gap-12 mb-12">
+                    <div style="width:40px;height:40px;background:rgba(21,101,192,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;">
+                        <i class="ph ph-sliders" style="color:#1565C0;font-size:1.2rem"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-0">Best HP LSTM</h6>
+                        <p class="mb-0" style="font-size:0.75rem;color:#aaa">Optuna Tuning</p>
+                    </div>
+                </div>
+                {% if training_info and training_info.best_hyperparameters %}
+                    {% for key, val in training_info.best_hyperparameters.items() %}
+                        <div class="hp-item">
+                            <span class="label">{{ key }}</span>
+                            <span class="value">{{ val }}</span>
+                        </div>
+                    {% endfor %}
+                    {% if training_info.epochs_run and training_info.epochs_run != '-' %}
+                        <div class="hp-item">
+                            <span class="label">Epoch</span>
+                            <span class="value">{{ training_info.epochs_run }}</span>
+                        </div>
+                    {% endif %}
+                    {% if training_info.training_time_seconds and training_info.training_time_seconds != '-' %}
+                        <div class="hp-item">
+                            <span class="label">Training Time</span>
+                            <span class="value">{{ "%.1f"|format(training_info.training_time_seconds) }}s</span>
+                        </div>
+                    {% endif %}
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">Data belum tersedia.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- HP Prophet -->
+        <div class="col-xxl-3 col-sm-6 anim-4">
+            <div class="card p-20 h-100">
+                <div class="d-flex align-items-center gap-12 mb-12">
+                    <div style="width:40px;height:40px;background:rgba(46,125,50,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;">
+                        <i class="ph ph-sliders" style="color:#2E7D32;font-size:1.2rem"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-0">Best HP Prophet</h6>
+                        <p class="mb-0" style="font-size:0.75rem;color:#aaa">Grid Search</p>
+                    </div>
+                </div>
+                {% if prophet_eval and prophet_eval.best_params %}
+                    {% for key, val in prophet_eval.best_params.items() %}
+                        <div class="hp-item">
+                            <span class="label">{{ key }}</span>
+                            <span class="value">{{ val }}</span>
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">Data belum tersedia.</p>
+                {% endif %}
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         GRAFIK: HARGA SAHAM BRIS
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+        <div class="col-lg-12 anim-5">
+            <div class="card">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-chart-line me-2"></i>Grafik Harga Saham BRIS (2021–2025)</h5>
+                        <p>Data historis harga penutupan (Close Price) dari Yahoo Finance</p>
+                    </div>
+                    {% if data_status.files.dataset_info %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='grafik_harga_close.html') }}"
+                            class="chart-iframe"
+                            height="420"
+                            loading="lazy">
+                        </iframe>
+                    {% else %}
+                        <div class="chart-placeholder" style="height:380px">
+                            <i class="ph ph-chart-line"></i>
+                            <strong>Grafik belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan notebook <code>train.ipynb</code> terlebih dahulu</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         GRAFIK: DATA SPLIT
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+        <div class="col-lg-12 anim-5">
+            <div class="card">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-scissors me-2"></i>Pembagian Data Training & Testing</h5>
+                        <p>
+                            Split 80:20 — training
+                            {{ splitting_info.train_size if splitting_info and splitting_info.train_size != '-' else '–' }}
+                            data, testing
+                            {{ splitting_info.test_size if splitting_info and splitting_info.test_size != '-' else '–' }}
+                            data
+                        </p>
+                    </div>
+                    {% if data_status.files.splitting_info %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='grafik_data_split.html') }}"
+                            class="chart-iframe"
+                            height="420"
+                            loading="lazy">
+                        </iframe>
+                    {% else %}
+                        <div class="chart-placeholder" style="height:380px">
+                            <i class="ph ph-scissors"></i>
+                            <strong>Grafik belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan Cell 6 notebook untuk menghasilkan grafik split</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         GRAFIK: TRAINING LOSS LSTM
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+        <div class="col-lg-12 anim-5">
+            <div class="card">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-brain me-2"></i>LSTM Training History (Loss)</h5>
+                        <p>Kurva training loss dan validation loss selama proses pelatihan model LSTM</p>
+                    </div>
+                    {% if data_status.files.lstm_training %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='lstm_training_loss.html') }}"
+                            class="chart-iframe"
+                            height="420"
+                            loading="lazy">
+                        </iframe>
+                    {% else %}
+                        <div class="chart-placeholder" style="height:380px">
+                            <i class="ph ph-brain"></i>
+                            <strong>Grafik belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan Cell 9 notebook untuk training LSTM</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         GRAFIK: PREDIKSI TESTING — SEJAJAR
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+
+        <div class="col-lg-6 anim-5">
+            <div class="card h-100">
+                <div class="card-body p-24">
+                    <div class="section-header" style="border-color:#1565C0">
+                        <h5><i class="ph ph-brain me-2" style="color:#1565C0"></i>Prediksi LSTM vs Aktual</h5>
+                        <p>Hasil prediksi LSTM pada data testing</p>
+                    </div>
+                    {% if data_status.files.lstm_evaluation %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='lstm_prediksi_vs_aktual.html') }}"
+                            class="chart-iframe"
+                            height="360"
+                            loading="lazy">
+                        </iframe>
+                    {% else %}
+                        <div class="chart-placeholder" style="height:320px">
+                            <i class="ph ph-brain"></i>
+                            <strong>Belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan Cell 10 notebook</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 anim-6">
+            <div class="card h-100">
+                <div class="card-body p-24">
+                    <div class="section-header" style="border-color:#2E7D32">
+                        <h5><i class="ph ph-trend-up me-2" style="color:#2E7D32"></i>Prediksi Prophet vs Aktual</h5>
+                        <p>Hasil prediksi Prophet pada data testing</p>
+                    </div>
+                    {% if data_status.files.prophet_evaluation %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='prophet_prediksi_vs_aktual.html') }}"
+                            class="chart-iframe"
+                            height="360"
+                            loading="lazy">
+                        </iframe>
+                    {% else %}
+                        <div class="chart-placeholder" style="height:320px">
+                            <i class="ph ph-trend-up"></i>
+                            <strong>Belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan Cell 11 notebook</p>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TABEL PERBANDINGAN + STATUS FILE
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+
+        <!-- Tabel perbandingan -->
+        <div class="col-lg-8 anim-5">
+            <div class="card h-100">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-table me-2"></i>Tabel Perbandingan Evaluasi</h5>
+                        <p>LSTM vs Prophet — Training & Testing</p>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Metrik</th>
+                                    <th>LSTM Training</th>
+                                    <th>LSTM Testing</th>
+                                    <th>Prophet Training</th>
+                                    <th>Prophet Testing</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% if lstm_eval and prophet_eval and lstm_eval.training_metrics and prophet_eval.training_metrics %}
+                                    {% set lt = lstm_eval.training_metrics %}
+                                    {% set le = lstm_eval.testing_metrics %}
+                                    {% set pt = prophet_eval.training_metrics %}
+                                    {% set pe = prophet_eval.testing_metrics %}
+                                    <tr>
+                                        <td><strong>MAE</strong></td>
+                                        <td>{% if lt.mae != '-' %}{{ "%.2f"|format(lt.mae) }}{% else %}–{% endif %}</td>
+                                        <td>{% if le.mae != '-' %}{{ "%.2f"|format(le.mae) }}{% else %}–{% endif %}</td>
+                                        <td>{% if pt.mae != '-' %}{{ "%.2f"|format(pt.mae) }}{% else %}–{% endif %}</td>
+                                        <td>{% if pe.mae != '-' %}{{ "%.2f"|format(pe.mae) }}{% else %}–{% endif %}</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>RMSE</strong></td>
+                                        <td>{% if lt.rmse != '-' %}{{ "%.2f"|format(lt.rmse) }}{% else %}–{% endif %}</td>
+                                        <td>{% if le.rmse != '-' %}{{ "%.2f"|format(le.rmse) }}{% else %}–{% endif %}</td>
+                                        <td>{% if pt.rmse != '-' %}{{ "%.2f"|format(pt.rmse) }}{% else %}–{% endif %}</td>
+                                        <td>{% if pe.rmse != '-' %}{{ "%.2f"|format(pe.rmse) }}{% else %}–{% endif %}</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>MAPE (%)</strong></td>
+                                        <td>
+                                            {% if lt.mape != '-' %}
+                                                <span class="{% if lt.mape <= 10 %}mape-good{% elif lt.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                                    {{ "%.2f"|format(lt.mape) }}%
+                                                </span>
+                                            {% else %}–{% endif %}
+                                        </td>
+                                        <td>
+                                            {% if le.mape != '-' %}
+                                                <span class="{% if le.mape <= 10 %}mape-good{% elif le.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                                    {{ "%.2f"|format(le.mape) }}%
+                                                </span>
+                                            {% else %}–{% endif %}
+                                        </td>
+                                        <td>
+                                            {% if pt.mape != '-' %}
+                                                <span class="{% if pt.mape <= 10 %}mape-good{% elif pt.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                                    {{ "%.2f"|format(pt.mape) }}%
+                                                </span>
+                                            {% else %}–{% endif %}
+                                        </td>
+                                        <td>
+                                            {% if pe.mape != '-' %}
+                                                <span class="{% if pe.mape <= 10 %}mape-good{% elif pe.mape <= 20 %}mape-fair{% else %}mape-poor{% endif %}">
+                                                    {{ "%.2f"|format(pe.mape) }}%
+                                                </span>
+                                            {% else %}–{% endif %}
+                                        </td>
+                                    </tr>
+                                {% else %}
+                                    <tr>
+                                        <td colspan="5" class="text-center text-muted py-4">
+                                            <i class="ph ph-warning me-2"></i>
+                                            Data belum tersedia. Jalankan notebook terlebih dahulu.
+                                        </td>
+                                    </tr>
+                                {% endif %}
+                            </tbody>
+                        </table>
+                    </div>
+
+                    {% if comparison and comparison.best_method and comparison.best_method != '-' %}
+                        <div class="info-box mt-16">
+                            <i class="ph ph-trophy me-2"></i>
+                            <strong>Kesimpulan:</strong> Metode
+                            <strong>{{ comparison.best_method }}</strong>
+                            menghasilkan prediksi lebih akurat berdasarkan nilai MAPE testing terkecil.
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Status file notebook -->
+        <div class="col-lg-4 anim-6">
+            <div class="card h-100">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-folder me-2"></i>Status File Notebook</h5>
+                        <p>{{ data_status.available }}/{{ data_status.total }} file tersedia</p>
+                    </div>
+
+                    <!-- Progress bar -->
+                    <div style="background:#e9ecef;border-radius:8px;height:8px;margin-bottom:16px;overflow:hidden">
+                        <div style="
+                            width:{{ data_status.percentage }}%;
+                            height:100%;
+                            background:{% if data_status.is_complete %}#4CAF50{% elif data_status.percentage >= 50 %}#FF9800{% else %}#F44336{% endif %};
+                            border-radius:8px;
+                            transition:width 0.8s ease;
+                        "></div>
+                    </div>
+
+                    {% set file_labels = {
+                        'dataset_info'      : 'Dataset Info',
+                        'splitting_info'    : 'Splitting Info',
+                        'lstm_evaluation'   : 'LSTM Evaluation',
+                        'prophet_evaluation': 'Prophet Evaluation',
+                        'comparison_results': 'Comparison',
+                        'future_predictions': 'Prediksi 365 Hari',
+                        'lstm_training'     : 'LSTM Training Info',
+                        'lstm_model'        : 'LSTM Model (.pth)',
+                        'prophet_model'     : 'Prophet Model (.pkl)',
+                        'scaler'            : 'Scaler (.pkl)'
+                    } %}
+
+                    {% for key, label in file_labels.items() %}
+                        <div class="status-item">
+                            <span>
+                                <span class="status-dot {{ 'dot-ok' if data_status.files.get(key) else 'dot-err' }}"></span>
+                                {{ label }}
+                            </span>
+                            <small style="color:{{ '#4CAF50' if data_status.files.get(key) else '#F44336' }};font-weight:600">
+                                {{ '✓ Ada' if data_status.files.get(key) else '✗ Kosong' }}
+                            </small>
+                        </div>
+                    {% endfor %}
+
+                    {% if not data_status.is_complete %}
+                        <div class="info-box mt-16"
+                             style="border-color:#FF9800;color:#E65100;background:rgba(255,152,0,0.05)">
+                            <i class="ph ph-warning me-2"></i>
+                            Jalankan semua cell di <code>train.ipynb</code> untuk melengkapi data.
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         GRAFIK: PREDIKSI 365 HARI
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24">
+        <div class="col-lg-12 anim-5">
+            <div class="card">
+                <div class="card-body p-24">
+                    <div class="section-header">
+                        <h5><i class="ph ph-calendar-check me-2"></i>Prediksi 365 Hari ke Depan</h5>
+                        <p>
+                            Proyeksi harga saham BRIS mulai
+                            {{ future_info.start_date if future_info and future_info.start_date != '-' else '–' }}
+                            hingga
+                            {{ future_info.end_date if future_info and future_info.end_date != '-' else '–' }}
+                        </p>
+                    </div>
+
+                    {% if data_status.files.future_predictions %}
+                        <iframe
+                            src="{{ url_for('serve_visualization', filename='prediksi_365_hari.html') }}"
+                            class="chart-iframe"
+                            height="480"
+                            loading="lazy">
+                        </iframe>
+
+                        {% if future_info and future_info.lstm_summary and future_info.lstm_summary.last != '-' %}
+                            <div class="row g-3 mt-12">
+                                <div class="col-md-6">
+                                    <div style="background:rgba(21,101,192,0.06);border-radius:12px;padding:14px">
+                                        <p style="font-size:0.75rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">
+                                            LSTM — Prediksi Hari ke-365
+                                        </p>
+                                        <div class="d-flex justify-content-between mb-4">
+                                            <span style="font-size:0.82rem;color:#6c757d">Min</span>
+                                            <strong>Rp {{ "{:,.0f}".format(future_info.lstm_summary.min) }}</strong>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-4">
+                                            <span style="font-size:0.82rem;color:#6c757d">Max</span>
+                                            <strong>Rp {{ "{:,.0f}".format(future_info.lstm_summary.max) }}</strong>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span style="font-size:0.82rem;color:#6c757d">Hari ke-365</span>
+                                            <strong style="color:#1565C0">
+                                                Rp {{ "{:,.0f}".format(future_info.lstm_summary.last) }}
+                                            </strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div style="background:rgba(46,125,50,0.06);border-radius:12px;padding:14px">
+                                        <p style="font-size:0.75rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">
+                                            Prophet — Prediksi Hari ke-365
+                                        </p>
+                                        <div class="d-flex justify-content-between mb-4">
+                                            <span style="font-size:0.82rem;color:#6c757d">Min</span>
+                                            <strong>Rp {{ "{:,.0f}".format(future_info.prophet_summary.min) }}</strong>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-4">
+                                            <span style="font-size:0.82rem;color:#6c757d">Max</span>
+                                            <strong>Rp {{ "{:,.0f}".format(future_info.prophet_summary.max) }}</strong>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span style="font-size:0.82rem;color:#6c757d">Hari ke-365</span>
+                                            <strong style="color:#2E7D32">
+                                                Rp {{ "{:,.0f}".format(future_info.prophet_summary.last) }}
+                                            </strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endif %}
+
+                    {% else %}
+                        <div class="chart-placeholder" style="height:420px">
+                            <i class="ph ph-calendar-check"></i>
+                            <strong>Prediksi 365 hari belum tersedia</strong>
+                            <p class="mt-2 mb-0">Jalankan Cell 13 notebook untuk menghasilkan prediksi masa depan</p>
+                        </div>
+                    {% endif %}
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div><!-- end p-24 -->
+{% endblock %}

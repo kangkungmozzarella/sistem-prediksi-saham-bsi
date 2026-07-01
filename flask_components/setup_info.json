@@ -1,0 +1,14 @@
+{
+  "libraries": [
+    "pandas",
+    "numpy",
+    "torch",
+    "prophet",
+    "scikit-learn",
+    "plotly"
+  ],
+  "research_title": "PERBANDINGAN METODE LSTM DAN PROPHET DALAM PREDIKSI HARGA SAHAM BANK SYARIAH INDONESIA (BRIS)",
+  "researcher": "IRA KHAIRA",
+  "nim": "220170071",
+  "timestamp": "2026-05-27T06:25:40.126540"
+}

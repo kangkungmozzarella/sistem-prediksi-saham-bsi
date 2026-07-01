@@ -1,0 +1,826 @@
+{% extends "layouts/main_layout.html" %}
+
+{% block title %}Tentang Penelitian - Prediksi Saham BRIS{% endblock %}
+
+{% block extra_css %}
+<style>
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        border: none;
+        border-radius: 16px;
+    }
+
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(21, 101, 192, 0.15);
+    }
+
+    .card-header {
+        border-radius: 16px 16px 0 0 !important;
+        border: none;
+        font-weight: 600;
+        padding: 16px 20px;
+    }
+
+    /* ── HERO ── */
+    .hero-section {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border-radius: 18px;
+        padding: 3rem 2rem;
+        margin-bottom: 2rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero-section::before {
+        content: '';
+        position: absolute;
+        top: -60px; right: -60px;
+        width: 250px; height: 250px;
+        background: rgba(255,255,255,0.06);
+        border-radius: 50%;
+    }
+
+    .hero-section::after {
+        content: '';
+        position: absolute;
+        bottom: -80px; left: -40px;
+        width: 200px; height: 200px;
+        background: rgba(255,255,255,0.04);
+        border-radius: 50%;
+    }
+
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(255,255,255,0.15);
+        border: 1px solid rgba(255,255,255,0.25);
+        color: white;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 0.84rem;
+        font-weight: 500;
+    }
+
+    /* ── STATS BOX ── */
+    .stats-box {
+        background: white;
+        border-radius: 12px;
+        padding: 1.2rem 1rem;
+        text-align: center;
+        border: 1px solid #e8f0fe;
+        transition: all 0.2s ease;
+    }
+
+    .stats-box:hover {
+        border-color: #1565C0;
+        box-shadow: 0 4px 16px rgba(21,101,192,0.12);
+    }
+
+    .stats-box h3 {
+        margin-bottom: 4px;
+        font-weight: 700;
+        font-size: 1.6rem;
+    }
+
+    .stats-box small { color: #6c757d; font-size: 0.78rem; }
+
+    /* ── GRADIENT HEADERS ── */
+    .bg-grad-blue    { background: linear-gradient(135deg, #1565C0, #0D47A1); }
+    .bg-grad-lstm    { background: linear-gradient(135deg, #1565C0, #1976D2); }
+    .bg-grad-prophet { background: linear-gradient(135deg, #2E7D32, #43A047); }
+    .bg-grad-orange  { background: linear-gradient(135deg, #E65100, #FF9800); }
+    .bg-grad-dark    { background: linear-gradient(135deg, #263238, #37474F); }
+    .bg-grad-teal    { background: linear-gradient(135deg, #00695C, #00897B); }
+
+    /* ── METODE CARD ── */
+    .method-detail-card {
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    /* ── ALUR LANGKAH ── */
+    .step-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 10px 0;
+        border-bottom: 1px solid #f0f4ff;
+    }
+
+    .step-item:last-child { border-bottom: none; }
+
+    .step-num {
+        width: 30px; height: 30px;
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 0.78rem; font-weight: 700;
+        flex-shrink: 0;
+    }
+
+    .step-content strong { font-size: 0.88rem; color: #0D1B2A; }
+    .step-content p { font-size: 0.82rem; color: #6c757d; margin: 0; }
+
+    /* ── INFO ROW ── */
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f4ff;
+        font-size: 0.84rem;
+    }
+
+    .info-row:last-child { border-bottom: none; }
+    .info-row .ilabel { color: #6c757d; }
+    .info-row .ivalue { font-weight: 700; color: #0D1B2A; }
+
+    /* ── TECH BADGE ── */
+    .tech-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(21,101,192,0.07);
+        border: 1px solid rgba(21,101,192,0.15);
+        color: #1565C0;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        margin: 3px;
+        transition: all 0.2s ease;
+    }
+
+    .tech-badge:hover {
+        background: rgba(21,101,192,0.15);
+        transform: translateY(-2px);
+    }
+
+    .tech-badge-green {
+        background: rgba(46,125,50,0.07);
+        border-color: rgba(46,125,50,0.18);
+        color: #2E7D32;
+    }
+
+    .tech-badge-green:hover { background: rgba(46,125,50,0.15); }
+
+    /* ── MAPE BADGE ── */
+    .mape-good {
+        background: rgba(76,175,80,0.12);
+        color: #2E7D32;
+        border: 1px solid rgba(76,175,80,0.3);
+        border-radius: 10px;
+        padding: 3px 9px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        display: inline-block;
+    }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight-box {
+        background: rgba(21,101,192,0.05);
+        border: 1px solid rgba(21,101,192,0.15);
+        border-left: 4px solid #1565C0;
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-size: 0.85rem;
+        color: #1565C0;
+        margin-top: 12px;
+    }
+
+    .highlight-box-green {
+        background: rgba(46,125,50,0.05);
+        border-color: rgba(46,125,50,0.15);
+        border-left-color: #2E7D32;
+        color: #2E7D32;
+    }
+
+    /* ── ANIMASI ── */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0);    }
+    }
+
+    .anim-1 { animation: fadeInUp 0.5s ease-out 0.05s both; }
+    .anim-2 { animation: fadeInUp 0.5s ease-out 0.10s both; }
+    .anim-3 { animation: fadeInUp 0.5s ease-out 0.15s both; }
+    .anim-4 { animation: fadeInUp 0.5s ease-out 0.20s both; }
+    .anim-5 { animation: fadeInUp 0.5s ease-out 0.25s both; }
+    .anim-6 { animation: fadeInUp 0.5s ease-out 0.30s both; }
+
+    @media (max-width: 768px) {
+        .hero-section { padding: 2rem 1.2rem; }
+        .hero-section h1 { font-size: 1.6rem; }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="p-24">
+
+    <!-- ══════════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════════ -->
+    <div class="hero-section text-center anim-1" style="position:relative;z-index:1">
+        <div class="mb-3">
+            <i class="ph ph-chart-line-up" style="font-size:4rem;opacity:0.9"></i>
+        </div>
+        <h1 class="fw-bold mb-2" style="font-size:2rem">Prediksi Harga Saham BRIS</h1>
+        <p style="font-size:0.95rem;opacity:0.9;max-width:680px;margin:0 auto 1.5rem">
+            PERBANDINGAN METODE <strong>LONG SHORT-TERM MEMORY (LSTM)</strong> DAN <strong>PROPHET</strong>
+            DALAM PREDIKSI HARGA SAHAM BANK SYARIAH INDONESIA (BRIS)
+        </p>
+        <div class="d-flex justify-content-center flex-wrap gap-10">
+            <span class="hero-badge"><i class="ph ph-user"></i>Ira Khaira · 220170071</span>
+            <span class="hero-badge"><i class="ph ph-buildings"></i>Teknik Informatika</span>
+            <span class="hero-badge"><i class="ph ph-university"></i>Universitas Malikussaleh</span>
+            <span class="hero-badge"><i class="ph ph-calendar"></i>Data 2021 – 2025</span>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 1: TENTANG + RINGKASAN HASIL
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24 anim-2">
+
+        <div class="col-lg-8">
+            <div class="card h-100">
+                <div class="card-header bg-grad-blue text-white">
+                    <h5 class="mb-0"><i class="ph ph-book-open me-2"></i>Tentang Penelitian</h5>
+                </div>
+                <div class="card-body p-24">
+                    <h6 class="fw-bold mb-8" style="color:#1565C0">Latar Belakang</h6>
+                    <p style="font-size:0.88rem;color:#555;line-height:1.75" class="mb-16">
+                        Saham Bank Syariah Indonesia (BRIS) merupakan instrumen investasi yang memiliki volatilitas
+                        tinggi dan sulit diprediksi secara manual. Penelitian ini membandingkan dua pendekatan
+                        berbeda dalam time series forecasting — <strong>LSTM</strong> sebagai metode deep learning
+                        dan <strong>Prophet</strong> sebagai metode statistical forecasting — untuk menghasilkan
+                        prediksi harga penutupan saham BRIS yang akurat.
+                    </p>
+
+                    <h6 class="fw-bold mb-8" style="color:#2E7D32">Tujuan Penelitian</h6>
+                    <ul style="font-size:0.87rem;color:#555;line-height:1.9" class="mb-16">
+                        <li>Mengimplementasikan metode LSTM dan Prophet untuk prediksi harga saham BRIS</li>
+                        <li>Membandingkan akurasi kedua metode menggunakan MAE, RMSE, dan MAPE</li>
+                        <li>Menentukan metode terbaik berdasarkan data historis 2021–2025</li>
+                        <li>Menghasilkan proyeksi harga saham BRIS 365 hari ke depan</li>
+                    </ul>
+
+                    <h6 class="fw-bold mb-8" style="color:#E65100">Data & Sumber</h6>
+                    <p style="font-size:0.87rem;color:#555;line-height:1.75" class="mb-0">
+                        Data historis harga saham BRIS (ticker: <strong>BRIS.JK</strong>) diperoleh dari
+                        <strong>Yahoo Finance</strong> mencakup periode Februari 2021 hingga Oktober 2025.
+                        Target prediksi adalah <strong>harga penutupan (Close Price)</strong> harian.
+                        Pembagian data menggunakan rasio <strong>80% training</strong> dan <strong>20% testing</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card h-100">
+                <div class="card-body p-20">
+                    <h6 class="fw-bold text-center mb-16" style="color:#0D1B2A">
+                        <i class="ph ph-chart-bar me-2"></i>Ringkasan Penelitian
+                    </h6>
+
+                    <div class="stats-box mb-10">
+                        <h3 style="color:#1565C0">{{ dataset_info.total_rows if dataset_info and dataset_info.total_rows != '-' else '1.160+' }}</h3>
+                        <small>Hari Perdagangan (2021–2025)</small>
+                    </div>
+
+                    <div class="stats-box mb-10">
+                        <h3 style="color:#2E7D32">2</h3>
+                        <small>Metode Dibandingkan</small>
+                    </div>
+
+                    <div class="stats-box mb-10">
+                        <h3 style="color:#E65100">365</h3>
+                        <small>Hari Prediksi ke Depan</small>
+                    </div>
+
+                    <div class="stats-box mb-10">
+                        <h3 style="color:#7B1FA2">3</h3>
+                        <small>Metrik Evaluasi (MAE · RMSE · MAPE)</small>
+                    </div>
+
+                    <div class="stats-box">
+                        {% if comparison and comparison.best_method and comparison.best_method != '-' %}
+                            <h3 style="color:#1565C0;font-size:1.3rem">{{ comparison.best_method }}</h3>
+                            <small>Metode Terbaik (MAPE Testing)</small>
+                        {% else %}
+                            <h3 style="color:#aaa;font-size:1.1rem">–</h3>
+                            <small>Metode Terbaik (belum diproses)</small>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 2: LSTM + PROPHET
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24 anim-3">
+
+        <!-- LSTM -->
+        <div class="col-lg-6">
+            <div class="card method-detail-card h-100">
+                <div class="card-header bg-grad-lstm text-white">
+                    <h5 class="mb-0"><i class="ph ph-brain me-2"></i>Long Short-Term Memory (LSTM)</h5>
+                </div>
+                <div class="card-body p-20">
+                    <p style="font-size:0.87rem;color:#555;line-height:1.75" class="mb-16">
+                        <strong>LSTM</strong> adalah arsitektur Recurrent Neural Network (RNN) yang dirancang
+                        untuk mengatasi masalah <em>vanishing gradient</em> dan mampu mempelajari
+                        dependensi jangka panjang dalam data sekuensial seperti harga saham.
+                    </p>
+
+                    <h6 class="fw-bold mb-10" style="color:#1565C0;font-size:0.85rem">Arsitektur & Parameter</h6>
+                    <div class="info-row">
+                        <span class="ilabel">Layer</span>
+                        <span class="ivalue">2 layer LSTM + Dense</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Lookback Window</span>
+                        <span class="ivalue">60 hari</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Normalisasi</span>
+                        <span class="ivalue">MinMaxScaler (0–1)</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Optimizer</span>
+                        <span class="ivalue">Adam</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Loss Function</span>
+                        <span class="ivalue">MSE</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Early Stopping</span>
+                        <span class="ivalue">Patience = 10</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Max Epoch</span>
+                        <span class="ivalue">100</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Framework</span>
+                        <span class="ivalue">PyTorch</span>
+                    </div>
+
+                    {% if training_info and training_info.best_hyperparameters %}
+                        <h6 class="fw-bold mt-14 mb-10" style="color:#1565C0;font-size:0.85rem">
+                            Best Hyperparameter (Optuna)
+                        </h6>
+                        {% for key, val in training_info.best_hyperparameters.items() %}
+                            <div class="info-row">
+                                <span class="ilabel">{{ key }}</span>
+                                <span class="ivalue">{{ val }}</span>
+                            </div>
+                        {% endfor %}
+                        {% if training_info.epochs_run and training_info.epochs_run != '-' %}
+                            <div class="info-row">
+                                <span class="ilabel">Epoch berjalan</span>
+                                <span class="ivalue">{{ training_info.epochs_run }}</span>
+                            </div>
+                        {% endif %}
+                    {% endif %}
+
+                    <div class="highlight-box mt-14">
+                        <i class="ph ph-info me-2"></i>
+                        Hyperparameter LSTM dicari otomatis menggunakan <strong>Optuna</strong>
+                        dengan 15 trial random search untuk meminimalkan validation loss.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prophet -->
+        <div class="col-lg-6">
+            <div class="card method-detail-card h-100">
+                <div class="card-header bg-grad-prophet text-white">
+                    <h5 class="mb-0"><i class="ph ph-trend-up me-2"></i>Prophet (Meta)</h5>
+                </div>
+                <div class="card-body p-20">
+                    <p style="font-size:0.87rem;color:#555;line-height:1.75" class="mb-16">
+                        <strong>Prophet</strong> adalah library forecasting open-source dari Meta yang menggunakan
+                        <em>additive model</em> untuk mendekomposisi time series menjadi komponen
+                        tren, musiman, dan hari libur. Robust terhadap missing values dan outlier.
+                    </p>
+
+                    <h6 class="fw-bold mb-10" style="color:#2E7D32;font-size:0.85rem">Komponen Model</h6>
+                    <div class="info-row">
+                        <span class="ilabel">Tren</span>
+                        <span class="ivalue">Piecewise linear / logistic</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Seasonality Mingguan</span>
+                        <span class="ivalue">Aktif</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Seasonality Tahunan</span>
+                        <span class="ivalue">Aktif</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Daily Seasonality</span>
+                        <span class="ivalue">Nonaktif</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Confidence Interval</span>
+                        <span class="ivalue">yhat_lower / yhat_upper</span>
+                    </div>
+
+                    {% if prophet_eval and prophet_eval.best_params %}
+                        <h6 class="fw-bold mt-14 mb-10" style="color:#2E7D32;font-size:0.85rem">
+                            Best Hyperparameter (Grid Search)
+                        </h6>
+                        {% for key, val in prophet_eval.best_params.items() %}
+                            <div class="info-row">
+                                <span class="ilabel">{{ key }}</span>
+                                <span class="ivalue">{{ val }}</span>
+                            </div>
+                        {% endfor %}
+                    {% else %}
+                        <h6 class="fw-bold mt-14 mb-10" style="color:#2E7D32;font-size:0.85rem">
+                            Grid Search Parameter
+                        </h6>
+                        <div class="info-row">
+                            <span class="ilabel">changepoint_prior_scale</span>
+                            <span class="ivalue">[0.01, 0.1, 0.5]</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="ilabel">seasonality_prior_scale</span>
+                            <span class="ivalue">[0.1, 1.0, 10.0]</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="ilabel">seasonality_mode</span>
+                            <span class="ivalue">additive / multiplicative</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="ilabel">Total kombinasi</span>
+                            <span class="ivalue">18 kombinasi</span>
+                        </div>
+                    {% endif %}
+
+                    <div class="highlight-box highlight-box-green mt-14">
+                        <i class="ph ph-info me-2"></i>
+                        Hyperparameter terbaik dipilih berdasarkan <strong>MAPE terkecil</strong>
+                        pada data testing dari 18 kombinasi grid search.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 3: ALUR PENELITIAN + EVALUASI
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24 anim-4">
+
+        <!-- Alur Penelitian -->
+        <div class="col-lg-6">
+            <div class="card h-100">
+                <div class="card-header bg-grad-orange text-white">
+                    <h5 class="mb-0"><i class="ph ph-list-numbers me-2"></i>Alur Penelitian</h5>
+                </div>
+                <div class="card-body p-20">
+                    <div class="step-item">
+                        <div class="step-num">1</div>
+                        <div class="step-content">
+                            <strong>Pengumpulan Data</strong>
+                            <p>Data historis BRIS.JK dari Yahoo Finance, periode 2021–2025</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">2</div>
+                        <div class="step-content">
+                            <strong>Preprocessing Data</strong>
+                            <p>Cleaning, normalisasi MinMaxScaler, pembuatan sequence LSTM (lookback 60 hari)</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">3</div>
+                        <div class="step-content">
+                            <strong>Pembagian Data</strong>
+                            <p>80% data training, 20% data testing secara kronologis</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">4</div>
+                        <div class="step-content">
+                            <strong>Hyperparameter Tuning</strong>
+                            <p>Optuna (15 trial) untuk LSTM · Grid search 18 kombinasi untuk Prophet</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">5</div>
+                        <div class="step-content">
+                            <strong>Training Model</strong>
+                            <p>Training dengan best hyperparameter + early stopping</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">6</div>
+                        <div class="step-content">
+                            <strong>Evaluasi & Perbandingan</strong>
+                            <p>MAE, RMSE, MAPE pada data training dan testing kedua metode</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">7</div>
+                        <div class="step-content">
+                            <strong>Prediksi 365 Hari</strong>
+                            <p>Proyeksi harga saham BRIS ke depan oleh kedua metode</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">8</div>
+                        <div class="step-content">
+                            <strong>Implementasi Flask</strong>
+                            <p>Web application dengan visualisasi interaktif Plotly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Evaluasi & Teknologi -->
+        <div class="col-lg-6">
+            <div class="card mb-16">
+                <div class="card-header bg-grad-teal text-white">
+                    <h5 class="mb-0"><i class="ph ph-chart-bar me-2"></i>Metrik Evaluasi</h5>
+                </div>
+                <div class="card-body p-20">
+                    <div class="info-row">
+                        <span class="ilabel"><strong>MAE</strong> — Mean Absolute Error</span>
+                        <span class="ivalue" style="color:#1565C0">Rata-rata selisih absolut</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel"><strong>RMSE</strong> — Root Mean Square Error</span>
+                        <span class="ivalue" style="color:#E65100">Penalti error besar</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel"><strong>MAPE</strong> — Mean Absolute % Error</span>
+                        <span class="ivalue" style="color:#2E7D32">Error dalam persen</span>
+                    </div>
+
+                    <div class="mt-14" style="font-size:0.82rem;color:#555">
+                        <p class="mb-6"><strong>Interpretasi MAPE:</strong></p>
+                        <div class="d-flex flex-wrap gap-6">
+                            <span class="mape-good">≤ 10% → Sangat Baik</span>
+                            <span style="background:rgba(255,152,0,0.12);color:#E65100;border:1px solid rgba(255,152,0,0.3);border-radius:10px;padding:3px 9px;font-size:0.78rem;font-weight:700">
+                                10–20% → Baik
+                            </span>
+                            <span style="background:rgba(244,67,54,0.12);color:#C62828;border:1px solid rgba(244,67,54,0.3);border-radius:10px;padding:3px 9px;font-size:0.78rem;font-weight:700">
+                                > 20% → Perlu Perbaikan
+                            </span>
+                        </div>
+                    </div>
+
+                    {% if lstm_eval and prophet_eval and lstm_eval.testing_metrics %}
+                        <div class="mt-14" style="background:#f8f9ff;border-radius:10px;padding:12px">
+                            <p style="font-size:0.75rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">
+                                Hasil Testing
+                            </p>
+                            <div class="info-row">
+                                <span class="ilabel">MAPE LSTM</span>
+                                <span class="ivalue">
+                                    {% set lm = lstm_eval.testing_metrics.mape %}
+                                    {% if lm != '-' %}
+                                        <span class="{% if lm <= 10 %}mape-good{% elif lm <= 20 %}mape-fair{% else %}mape-poor{% endif %}"
+                                              style="border-radius:8px;padding:2px 8px;font-size:0.78rem;font-weight:700">
+                                            {{ "%.2f"|format(lm) }}%
+                                        </span>
+                                    {% else %}–{% endif %}
+                                </span>
+                            </div>
+                            <div class="info-row">
+                                <span class="ilabel">MAPE Prophet</span>
+                                <span class="ivalue">
+                                    {% set pm = prophet_eval.testing_metrics.mape %}
+                                    {% if pm != '-' %}
+                                        <span class="{% if pm <= 10 %}mape-good{% elif pm <= 20 %}mape-fair{% else %}mape-poor{% endif %}"
+                                              style="border-radius:8px;padding:2px 8px;font-size:0.78rem;font-weight:700">
+                                            {{ "%.2f"|format(pm) }}%
+                                        </span>
+                                    {% else %}–{% endif %}
+                                </span>
+                            </div>
+                            {% if comparison and comparison.best_method != '-' %}
+                                <div class="info-row">
+                                    <span class="ilabel">Metode Terbaik</span>
+                                    <span class="ivalue" style="color:#1565C0">{{ comparison.best_method }}</span>
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Teknologi -->
+            <div class="card">
+                <div class="card-header bg-grad-dark text-white">
+                    <h5 class="mb-0"><i class="ph ph-code me-2"></i>Teknologi yang Digunakan</h5>
+                </div>
+                <div class="card-body p-20">
+                    <p style="font-size:0.78rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px">
+                        Machine Learning
+                    </p>
+                    <div class="mb-14">
+                        <span class="tech-badge"><i class="ph ph-brain"></i>PyTorch</span>
+                        <span class="tech-badge"><i class="ph ph-trend-up"></i>Prophet</span>
+                        <span class="tech-badge"><i class="ph ph-lightning"></i>Optuna</span>
+                        <span class="tech-badge"><i class="ph ph-chart-line"></i>Scikit-learn</span>
+                        <span class="tech-badge"><i class="ph ph-table"></i>Pandas</span>
+                        <span class="tech-badge"><i class="ph ph-math-operations"></i>NumPy</span>
+                    </div>
+                    <p style="font-size:0.78rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px">
+                        Web & Visualisasi
+                    </p>
+                    <div>
+                        <span class="tech-badge tech-badge-green"><i class="ph ph-flask"></i>Flask</span>
+                        <span class="tech-badge tech-badge-green"><i class="ph ph-chart-bar"></i>Plotly</span>
+                        <span class="tech-badge tech-badge-green"><i class="ph ph-layout"></i>Bootstrap 5</span>
+                        <span class="tech-badge tech-badge-green"><i class="ph ph-notebook"></i>Jupyter</span>
+                        <span class="tech-badge tech-badge-green"><i class="ph ph-database"></i>Yahoo Finance API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 4: KESIMPULAN & IDENTITAS
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-24 anim-5">
+
+        <!-- Kesimpulan -->
+        <div class="col-lg-8">
+            <div class="card h-100">
+                <div class="card-header bg-grad-prophet text-white">
+                    <h5 class="mb-0"><i class="ph ph-trophy me-2"></i>Kesimpulan & Kontribusi Penelitian</h5>
+                </div>
+                <div class="card-body p-20">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold mb-10" style="color:#2E7D32;font-size:0.88rem">
+                                <i class="ph ph-check-circle me-2"></i>Temuan Utama
+                            </h6>
+                            <ul style="font-size:0.85rem;color:#555;line-height:1.9" class="mb-16">
+                                <li>Kedua metode LSTM dan Prophet dapat diterapkan untuk prediksi harga saham BRIS</li>
+                                <li>Hyperparameter tuning otomatis meningkatkan akurasi model secara signifikan</li>
+                                <li>LSTM unggul dalam menangkap pola non-linear jangka panjang</li>
+                                <li>Prophet lebih cepat dan mudah diinterpretasikan</li>
+                                <li>Prediksi 365 hari ke depan berhasil dihasilkan oleh kedua metode</li>
+                            </ul>
+
+                            <h6 class="fw-bold mb-10" style="color:#1565C0;font-size:0.88rem">
+                                <i class="ph ph-book-bookmark me-2"></i>Kontribusi Akademik
+                            </h6>
+                            <p style="font-size:0.84rem;color:#555;line-height:1.75" class="mb-0">
+                                Memberikan studi komparatif yang komprehensif antara metode deep learning (LSTM)
+                                dan statistical forecasting (Prophet) untuk prediksi harga saham syariah di Indonesia,
+                                dilengkapi dengan hyperparameter tuning otomatis.
+                            </p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold mb-10" style="color:#E65100;font-size:0.88rem">
+                                <i class="ph ph-lightbulb me-2"></i>Kontribusi Praktis
+                            </h6>
+                            <p style="font-size:0.84rem;color:#555;line-height:1.75" class="mb-16">
+                                Menghasilkan sistem web prediksi saham BRIS yang dapat diakses secara real-time,
+                                membantu investor dalam pengambilan keputusan investasi berdasarkan proyeksi
+                                harga 365 hari ke depan.
+                            </p>
+
+                            <h6 class="fw-bold mb-10" style="color:#7B1FA2;font-size:0.88rem">
+                                <i class="ph ph-monitor me-2"></i>Kontribusi Teknologi
+                            </h6>
+                            <p style="font-size:0.84rem;color:#555;line-height:1.75" class="mb-0">
+                                Menyediakan pipeline machine learning end-to-end — dari Jupyter Notebook
+                                hingga Flask web application — dengan visualisasi interaktif Plotly
+                                yang terintegrasi dan siap digunakan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Identitas Peneliti -->
+        <div class="col-lg-4">
+            <div class="card h-100">
+                <div class="card-header bg-grad-blue text-white">
+                    <h5 class="mb-0"><i class="ph ph-user-circle me-2"></i>Identitas Peneliti</h5>
+                </div>
+                <div class="card-body p-20">
+                    <div class="text-center mb-20">
+                        <div style="
+                            width:80px;height:80px;
+                            background:linear-gradient(135deg,#1565C0,#0D47A1);
+                            border-radius:50%;
+                            display:flex;align-items:center;justify-content:center;
+                            margin:0 auto 12px;
+                            font-size:2.2rem;color:white;
+                        ">
+                            <i class="ph ph-user"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2" style="color:#0D1B2A">Ira Khaira</h5>
+                        <span style="background:rgba(21,101,192,0.1);color:#1565C0;border:1px solid rgba(21,101,192,0.2);border-radius:10px;padding:3px 12px;font-size:0.8rem;font-weight:600">
+                            220170071
+                        </span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="ilabel">Program Studi</span>
+                        <span class="ivalue">Teknik Informatika</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Fakultas</span>
+                        <span class="ivalue">Fakultas Teknik</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Universitas</span>
+                        <span class="ivalue">Unimal</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Jenis Karya</span>
+                        <span class="ivalue">Skripsi (S1)</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Tahun</span>
+                        <span class="ivalue">2025</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Objek Penelitian</span>
+                        <span class="ivalue">Saham BRIS.JK</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="ilabel">Periode Data</span>
+                        <span class="ivalue">2021 – 2025</span>
+                    </div>
+
+                    <div style="background:rgba(21,101,192,0.05);border-radius:10px;padding:12px;margin-top:14px;text-align:center">
+                        <p style="font-size:0.75rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">
+                            Metode Penelitian
+                        </p>
+                        <div>
+                            <span style="background:rgba(21,101,192,0.1);color:#1565C0;border:1px solid rgba(21,101,192,0.2);border-radius:10px;padding:3px 10px;font-size:0.78rem;font-weight:600;margin:2px;display:inline-block">
+                                LSTM
+                            </span>
+                            <span style="background:rgba(46,125,50,0.1);color:#2E7D32;border:1px solid rgba(46,125,50,0.2);border-radius:10px;padding:3px 10px;font-size:0.78rem;font-weight:600;margin:2px;display:inline-block">
+                                Prophet
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         FOOTER CARD
+    ══════════════════════════════════════ -->
+    <div class="card anim-6" style="background:#f8f9ff;border:1px solid #e8f0fe">
+        <div class="card-body text-center py-24">
+            <h5 class="fw-bold mb-8" style="color:#1565C0">
+                <i class="ph ph-chart-line-up me-2"></i>
+                Prediksi Saham BRIS — LSTM vs Prophet
+            </h5>
+            <p style="font-size:0.87rem;color:#6c757d;max-width:680px;margin:0 auto 16px;line-height:1.75">
+                Penelitian ini berhasil mengimplementasikan dan membandingkan metode LSTM dan Prophet
+                untuk prediksi harga saham BRIS, menghasilkan proyeksi 365 hari ke depan dengan evaluasi
+                menggunakan MAE, RMSE, dan MAPE secara komprehensif.
+            </p>
+            <div class="d-flex justify-content-center flex-wrap gap-16">
+                <span style="color:#6c757d;font-size:0.84rem">
+                    <i class="ph ph-database me-1"></i>BRIS.JK · Yahoo Finance
+                </span>
+                <span style="color:#6c757d;font-size:0.84rem">
+                    <i class="ph ph-brain me-1"></i>LSTM · PyTorch
+                </span>
+                <span style="color:#6c757d;font-size:0.84rem">
+                    <i class="ph ph-trend-up me-1"></i>Prophet · Meta
+                </span>
+                <span style="color:#6c757d;font-size:0.84rem">
+                    <i class="ph ph-chart-bar me-1"></i>MAE · RMSE · MAPE
+                </span>
+                <span style="color:#6c757d;font-size:0.84rem">
+                    <i class="ph ph-flask me-1"></i>Flask · Plotly
+                </span>
+            </div>
+        </div>
+    </div>
+
+</div><!-- end p-24 -->
+{% endblock %}

@@ -1,0 +1,8 @@
+Metrik,LSTM,Prophet
+MAE (Training),198.01,134.57
+RMSE (Training),222.90,174.45
+MAPE Training (%),12.61%,7.13%
+MAE (Testing),96.67,776.08
+RMSE (Testing),131.37,897.32
+MAPE Testing (%),3.71%,29.52%
+Waktu Prediksi (detik),0.0255,0.2142

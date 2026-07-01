@@ -1,0 +1,27 @@
+{
+  "total_rows": 1160,
+  "columns": [
+    "Date",
+    "Close",
+    "High",
+    "Low",
+    "Open",
+    "Volume"
+  ],
+  "period_start": "2021-01-04",
+  "period_end": "2025-10-24",
+  "missing_values": {
+    "Date": 0,
+    "Close": 0,
+    "High": 0,
+    "Low": 0,
+    "Open": 0,
+    "Volume": 0
+  },
+  "close_stats": {
+    "min": 1076.587158,
+    "max": 3553.28418,
+    "mean": 2054.5954917112067,
+    "std": 564.4387310987431
+  }
+}

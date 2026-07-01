@@ -1,0 +1,18 @@
+{
+  "best_params": {
+    "changepoint_prior_scale": 0.01,
+    "seasonality_prior_scale": 1.0,
+    "seasonality_mode": "additive"
+  },
+  "training_metrics": {
+    "mae": 134.5656251880531,
+    "rmse": 174.44641377445367,
+    "mape": 7.133202755684491
+  },
+  "testing_metrics": {
+    "mae": 776.0798526357712,
+    "rmse": 897.3242997431582,
+    "mape": 29.518172450191987
+  },
+  "prediction_time": 0.2141704559326172
+}

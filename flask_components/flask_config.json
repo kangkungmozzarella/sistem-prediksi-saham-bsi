@@ -1,0 +1,32 @@
+{
+  "model_paths": {
+    "lstm_checkpoint": "flask_components/models/lstm_checkpoint.pth",
+    "prophet_model": "flask_components/models/prophet_model.pkl",
+    "complete_pipeline": "flask_components/models/complete_pipeline.pkl",
+    "scaler": "flask_components/models/scaler.pkl"
+  },
+  "data_paths": {
+    "dataset": "flask_components/data/dataset_cleaned.csv",
+    "train": "flask_components/data/train_data.csv",
+    "test": "flask_components/data/test_data.csv",
+    "future_predictions": "flask_components/results/future_predictions_365.csv",
+    "comparison": "flask_components/results/comparison_results.json"
+  },
+  "visualization_paths": {
+    "harga_close": "flask_components/visualizations/grafik_harga_close.html",
+    "candlestick": "flask_components/visualizations/grafik_candlestick.html",
+    "data_split": "flask_components/visualizations/grafik_data_split.html",
+    "lstm_loss": "flask_components/visualizations/lstm_training_loss.html",
+    "lstm_pred": "flask_components/visualizations/lstm_prediksi_vs_aktual.html",
+    "prophet_pred": "flask_components/visualizations/prophet_prediksi_vs_aktual.html",
+    "perbandingan_metrik": "flask_components/visualizations/perbandingan_metrik.html",
+    "perbandingan_prediksi": "flask_components/visualizations/perbandingan_prediksi_gabungan.html",
+    "prediksi_365": "flask_components/visualizations/prediksi_365_hari.html"
+  },
+  "app_settings": {
+    "title": "Prediksi Harga Saham BRIS - LSTM vs Prophet",
+    "researcher": "IRA KHAIRA",
+    "nim": "220170071",
+    "version": "1.0.0"
+  }
+}

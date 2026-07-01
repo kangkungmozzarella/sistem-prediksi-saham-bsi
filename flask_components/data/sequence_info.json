@@ -1,0 +1,14 @@
+{
+  "lookback": 60,
+  "X_train_shape": [
+    868,
+    60,
+    1
+  ],
+  "X_test_shape": [
+    232,
+    60,
+    1
+  ],
+  "scaler": "MinMaxScaler(0,1)"
+}

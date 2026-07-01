@@ -1,0 +1,786 @@
+{% extends "layouts/main_layout.html" %}
+
+{% block title %}Prediksi Masa Depan - Saham BRIS{% endblock %}
+
+{% block extra_css %}
+<style>
+    .page-header {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border-radius: 18px;
+        padding: 1.6rem 2rem;
+        margin-bottom: 1.5rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .page-header::before {
+        content: '';
+        position: absolute;
+        top: -50px; right: -50px;
+        width: 180px; height: 180px;
+        background: rgba(255,255,255,0.06);
+        border-radius: 50%;
+    }
+
+    /* ── FORM CARD ── */
+    .form-card {
+        background: white;
+        border-radius: 18px;
+        border: none;
+        box-shadow: 0 4px 20px rgba(21,101,192,0.10);
+        padding: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* ── PRESET BUTTONS ── */
+    .preset-btn {
+        padding: 8px 18px;
+        border-radius: 20px;
+        border: 2px solid #BBDEFB;
+        background: white;
+        color: #1565C0;
+        font-size: 0.83rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .preset-btn:hover,
+    .preset-btn.active {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        border-color: #1565C0;
+        color: white;
+        box-shadow: 0 4px 12px rgba(21,101,192,0.3);
+    }
+
+    /* ── INPUT HARI ── */
+    .hari-input {
+        border: 2px solid #BBDEFB;
+        border-radius: 12px;
+        padding: 12px 16px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #1565C0;
+        text-align: center;
+        width: 130px;
+        transition: all 0.2s ease;
+    }
+
+    .hari-input:focus {
+        outline: none;
+        border-color: #1565C0;
+        box-shadow: 0 0 0 4px rgba(21,101,192,0.12);
+    }
+
+    /* ── SUBMIT BUTTON ── */
+    .btn-predict {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border: none;
+        border-radius: 12px;
+        padding: 13px 32px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .btn-predict:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(21,101,192,0.35);
+    }
+
+    .btn-predict:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    /* ── SUMMARY CARDS ── */
+    .summary-card {
+        border-radius: 14px;
+        border: 1px solid #e8f0fe;
+        padding: 1.2rem;
+        text-align: center;
+        transition: all 0.2s ease;
+    }
+
+    .summary-card:hover {
+        border-color: #1565C0;
+        box-shadow: 0 4px 14px rgba(21,101,192,0.10);
+    }
+
+    .summary-card .sc-label {
+        font-size: 0.75rem;
+        color: #90a4c8;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        margin-bottom: 6px;
+    }
+
+    .summary-card .sc-value {
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: 2px;
+    }
+
+    .summary-card .sc-sub {
+        font-size: 0.75rem;
+        color: #aaa;
+    }
+
+    /* ── TABEL ── */
+    .table-pred thead th {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        font-size: 0.81rem;
+        font-weight: 600;
+        text-align: center;
+        vertical-align: middle;
+        border: none;
+        padding: 11px 10px;
+        white-space: nowrap;
+    }
+
+    .table-pred tbody td {
+        text-align: center;
+        vertical-align: middle;
+        font-size: 0.83rem;
+        padding: 9px 10px;
+    }
+
+    .table-pred tbody tr:hover { background: rgba(21,101,192,0.04); }
+
+    .td-lstm    { color: #1565C0; font-weight: 600; }
+    .td-prophet { color: #2E7D32; font-weight: 600; }
+
+    .diff-up   { color: #C62828; font-size: 0.78rem; }
+    .diff-down { color: #2E7D32; font-size: 0.78rem; }
+
+    /* ── DATATABLES ── */
+    .dataTables_wrapper .dataTables_length,
+    .dataTables_wrapper .dataTables_filter { margin-bottom: 0; }
+    .dataTables_wrapper > .row:first-child { margin-bottom: 14px; }
+    .dataTables_wrapper .dataTables_paginate { padding-top: 0.8rem; }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button {
+        padding: 0.35rem 0.65rem !important;
+        margin: 0 2px !important;
+        border-radius: 8px !important;
+        min-width: 34px !important;
+        text-align: center !important;
+        display: inline-block !important;
+        font-size: 0.82rem !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+        background: #1565C0 !important;
+        color: white !important;
+        border: 1px solid #1565C0 !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button:hover:not(.current):not(.disabled) {
+        background: rgba(21,101,192,0.08) !important;
+        border: 1px solid #1565C0 !important;
+        color: #1565C0 !important;
+    }
+
+    .dataTables_wrapper .dataTables_info   { font-size: 0.82rem; color: #6c757d; }
+    .dataTables_wrapper .dataTables_length { font-size: 0.82rem; }
+    .dataTables_wrapper .dataTables_filter { font-size: 0.82rem; }
+
+    /* ── LOADING ── */
+    .loading-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(255,255,255,0.75);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .loading-overlay.show { display: flex; }
+
+    .spinner-ring {
+        width: 54px; height: 54px;
+        border: 5px solid #BBDEFB;
+        border-top: 5px solid #1565C0;
+        border-radius: 50%;
+        animation: spin 0.9s linear infinite;
+    }
+
+    @keyframes spin {
+        0%   { transform: rotate(0deg);   }
+        100% { transform: rotate(360deg); }
+    }
+
+    /* ── INFO BOX ── */
+    .info-box {
+        background: rgba(21,101,192,0.05);
+        border: 1px solid rgba(21,101,192,0.15);
+        border-left: 4px solid #1565C0;
+        border-radius: 10px;
+        padding: 11px 14px;
+        font-size: 0.83rem;
+        color: #1565C0;
+    }
+
+    /* ── ANIMASI ── */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to   { opacity: 1; transform: translateY(0);    }
+    }
+
+    .fade-in { animation: fadeInUp 0.4s ease-out both; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="p-24">
+
+    <!-- LOADING OVERLAY -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner-ring"></div>
+        <p style="color:#1565C0;font-weight:600;font-size:0.9rem">
+            Memproses prediksi... mohon tunggu
+        </p>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header" style="position:relative;z-index:1">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-12">
+            <div>
+                <h4 class="fw-bold mb-1">
+                    <i class="ph ph-calendar-check me-2"></i>Prediksi Masa Depan
+                </h4>
+                <p style="font-size:0.87rem;opacity:0.88;margin:0">
+                    Prediksi harga saham BRIS menggunakan LSTM & Prophet · Input jumlah hari sesuai kebutuhan
+                </p>
+            </div>
+            <div class="d-flex gap-8">
+                <span style="background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);color:white;padding:5px 14px;border-radius:20px;font-size:0.8rem;font-weight:600">
+                    <i class="ph ph-brain me-1"></i>LSTM
+                </span>
+                <span style="background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);color:white;padding:5px 14px;border-radius:20px;font-size:0.8rem;font-weight:600">
+                    <i class="ph ph-trend-up me-1"></i>Prophet
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         FORM INPUT
+    ══════════════════════════════════════ -->
+    <div class="form-card fade-in">
+        <form method="POST" action="{{ url_for('prediksi_masa_depan') }}" id="predForm">
+
+            <div class="row align-items-end g-4">
+
+                <!-- Input hari manual -->
+                <div class="col-lg-3 col-md-6">
+                    <label class="fw-bold mb-8 d-block" style="font-size:0.88rem;color:#0D1B2A">
+                        <i class="ph ph-calendar me-2" style="color:#1565C0"></i>Jumlah Hari Prediksi
+                    </label>
+                    <div class="d-flex align-items-center gap-10">
+                        <input
+                            type="number"
+                            id="jumlahHari"
+                            name="jumlah_hari"
+                            class="hari-input"
+                            value="{{ hari_input }}"
+                            min="1"
+                            max="730"
+                            required
+                        >
+                        <span style="color:#6c757d;font-size:0.83rem">hari ke depan</span>
+                    </div>
+                    <p style="font-size:0.75rem;color:#aaa;margin-top:4px">Maks. 730 hari (2 tahun)</p>
+                </div>
+
+                <!-- Preset buttons -->
+                <div class="col-lg-6 col-md-6">
+                    <label class="fw-bold mb-8 d-block" style="font-size:0.88rem;color:#0D1B2A">
+                        <i class="ph ph-lightning me-2" style="color:#FF9800"></i>Pilihan Cepat
+                    </label>
+                    <div class="d-flex gap-8 flex-wrap">
+                        <button type="button" class="preset-btn {% if hari_input == 7 %}active{% endif %}"
+                            onclick="setHari(7)">7 Hari</button>
+                        <button type="button" class="preset-btn {% if hari_input == 30 %}active{% endif %}"
+                            onclick="setHari(30)">1 Bulan</button>
+                        <button type="button" class="preset-btn {% if hari_input == 90 %}active{% endif %}"
+                            onclick="setHari(90)">3 Bulan</button>
+                        <button type="button" class="preset-btn {% if hari_input == 180 %}active{% endif %}"
+                            onclick="setHari(180)">6 Bulan</button>
+                        <button type="button" class="preset-btn {% if hari_input == 365 %}active{% endif %}"
+                            onclick="setHari(365)">1 Tahun</button>
+                        <button type="button" class="preset-btn {% if hari_input == 730 %}active{% endif %}"
+                            onclick="setHari(730)">2 Tahun</button>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="col-lg-3">
+                    {% if data_ready %}
+                        <button type="submit" class="btn-predict w-100" id="btnPredict">
+                            <i class="ph ph-play"></i>
+                            Jalankan Prediksi
+                        </button>
+                    {% else %}
+                        <button type="button" class="btn-predict w-100" disabled>
+                            <i class="ph ph-warning"></i>
+                            Model Belum Siap
+                        </button>
+                    {% endif %}
+                </div>
+
+            </div>
+
+            <!-- Info tanggal mulai -->
+            <div class="mt-16 d-flex align-items-center gap-16 flex-wrap">
+                {% if last_date %}
+                    <div class="info-box" style="padding:8px 14px">
+                        <i class="ph ph-calendar-blank me-2"></i>
+                        Data historis terakhir: <strong>{{ last_date }}</strong>
+                        · Prediksi dimulai dari hari berikutnya (hari kerja bursa)
+                    </div>
+                {% else %}
+                    <div class="info-box" style="border-color:#FF9800;color:#E65100;background:rgba(255,152,0,0.05)">
+                        <i class="ph ph-warning me-2"></i>
+                        Model belum tersedia. Jalankan notebook <code>train.ipynb</code> terlebih dahulu.
+                    </div>
+                {% endif %}
+            </div>
+
+        </form>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         ERROR
+    ══════════════════════════════════════ -->
+    {% if error_msg %}
+        <div style="background:rgba(244,67,54,0.08);border:1px solid rgba(244,67,54,0.2);border-left:4px solid #F44336;border-radius:10px;padding:12px 16px;font-size:0.83rem;color:#C62828;margin-bottom:1.5rem">
+            <i class="ph ph-warning-circle me-2"></i>{{ error_msg }}
+        </div>
+    {% endif %}
+
+    <!-- ══════════════════════════════════════
+         HASIL PREDIKSI
+    ══════════════════════════════════════ -->
+    {% if result %}
+        <div class="fade-in">
+
+            <!-- Summary cards -->
+            <div class="row g-3 mb-20">
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">Total Hari</p>
+                        <div class="sc-value" style="color:#1565C0">{{ result.total }}</div>
+                        <p class="sc-sub">hari kerja</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">Periode</p>
+                        <div class="sc-value" style="font-size:0.88rem;color:#555">
+                            {{ result.last_date }}<br>→ {{ result.end_date }}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">LSTM — Min</p>
+                        <div class="sc-value" style="color:#1565C0">Rp {{ "{:,.0f}".format(result.lstm_min) }}</div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">LSTM — Max</p>
+                        <div class="sc-value" style="color:#1565C0">Rp {{ "{:,.0f}".format(result.lstm_max) }}</div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">Prophet — Min</p>
+                        <div class="sc-value" style="color:#2E7D32">Rp {{ "{:,.0f}".format(result.prop_min) }}</div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="summary-card">
+                        <p class="sc-label">Prophet — Max</p>
+                        <div class="sc-value" style="color:#2E7D32">Rp {{ "{:,.0f}".format(result.prop_max) }}</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Prediksi hari terakhir highlight -->
+            <div class="row g-3 mb-20">
+                <div class="col-md-6">
+                    <div style="background:rgba(21,101,192,0.06);border-radius:14px;padding:1.2rem;border:1px solid rgba(21,101,192,0.12)">
+                        <p style="font-size:0.73rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">
+                            <i class="ph ph-brain me-1"></i>LSTM — Prediksi Hari ke-{{ result.total }}
+                        </p>
+                        <div style="font-size:1.6rem;font-weight:700;color:#1565C0">
+                            Rp {{ "{:,.0f}".format(result.lstm_last) }}
+                        </div>
+                        <p style="font-size:0.78rem;color:#6c757d;margin-top:4px;margin-bottom:0">
+                            Tanggal: {{ result.end_date }}
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div style="background:rgba(46,125,50,0.06);border-radius:14px;padding:1.2rem;border:1px solid rgba(46,125,50,0.12)">
+                        <p style="font-size:0.73rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">
+                            <i class="ph ph-trend-up me-1"></i>Prophet — Prediksi Hari ke-{{ result.total }}
+                        </p>
+                        <div style="font-size:1.6rem;font-weight:700;color:#2E7D32">
+                            Rp {{ "{:,.0f}".format(result.prop_last) }}
+                        </div>
+                        <p style="font-size:0.78rem;color:#6c757d;margin-top:4px;margin-bottom:0">
+                            Tanggal: {{ result.end_date }}
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grafik prediksi -->
+            <div style="background:white;border-radius:16px;box-shadow:0 4px 16px rgba(21,101,192,0.08);padding:1.5rem;margin-bottom:1.5rem">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px">
+                    <div>
+                        <h6 class="fw-bold mb-1" style="color:#0D1B2A">
+                            <i class="ph ph-chart-line-up me-2"></i>Grafik Prediksi Harga Saham BRIS
+                        </h6>
+                        <p style="font-size:0.8rem;color:#6c757d;margin:0">
+                            LSTM vs Prophet
+                            {% if result.actual_count > 0 %} vs <span style="color:#E65100">Aktual Yahoo Finance</span>{% endif %}
+                            · {{ result.last_date }} → {{ result.end_date }}
+                        </p>
+                    </div>
+                </div>
+                <div id="chartPrediksi"></div>
+            </div>
+
+            <!-- Tabel prediksi -->
+            <div style="background:white;border-radius:16px;box-shadow:0 4px 16px rgba(21,101,192,0.08);padding:1.5rem">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px">
+                    <div>
+                        <h6 class="fw-bold mb-1" style="color:#0D1B2A">
+                            <i class="ph ph-table me-2"></i>Tabel Prediksi Harga Saham BRIS
+                        </h6>
+                        <p style="font-size:0.8rem;color:#6c757d;margin:0">
+                            {{ result.total }} hari ke depan · LSTM vs Prophet
+                            {% if result.actual_count > 0 %}· <span style="color:#E65100">{{ result.actual_count }} hari ada data aktual Yahoo Finance</span>{% endif %}
+                            · {{ result.last_date }} → {{ result.end_date }}
+                        </p>
+                    </div>
+                    <div class="d-flex gap-8 flex-wrap">
+                        <span style="background:rgba(21,101,192,0.1);color:#1565C0;border:1px solid rgba(21,101,192,0.2);border-radius:10px;padding:3px 10px;font-size:0.78rem;font-weight:600">
+                            <i class="ph ph-brain me-1"></i>LSTM
+                        </span>
+                        <span style="background:rgba(46,125,50,0.1);color:#2E7D32;border:1px solid rgba(46,125,50,0.2);border-radius:10px;padding:3px 10px;font-size:0.78rem;font-weight:600">
+                            <i class="ph ph-trend-up me-1"></i>Prophet
+                        </span>
+                        {% if result.actual_count > 0 %}
+                        <span style="background:rgba(230,81,0,0.08);color:#E65100;border:1px solid rgba(230,81,0,0.2);border-radius:10px;padding:3px 10px;font-size:0.78rem;font-weight:600">
+                            <i class="ph ph-database me-1"></i>{{ result.actual_count }} hari ada data aktual YF
+                        </span>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table id="tablePrediksi" class="table table-hover table-pred mb-0">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Tanggal</th>
+                                <th>Prediksi LSTM (IDR)</th>
+                                <th>Prediksi Prophet (IDR)</th>
+                                <th>Selisih (LSTM–Prophet)</th>
+                                <th style="background:linear-gradient(135deg,#E65100,#BF360C)">Aktual Yahoo Finance (IDR)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in result.rows %}
+                                <tr>
+                                    <td>{{ row.no }}</td>
+                                    <td style="white-space:nowrap;font-weight:600">{{ row.tanggal }}</td>
+                                    <td class="td-lstm">Rp {{ "{:,.0f}".format(row.lstm) }}</td>
+                                    <td class="td-prophet">Rp {{ "{:,.0f}".format(row.prophet) }}</td>
+                                    <td>
+                                        {% if row.selisih > 0 %}
+                                            <span class="diff-up">
+                                                ▲ Rp {{ "{:,.0f}".format(row.selisih) }}
+                                            </span>
+                                        {% elif row.selisih < 0 %}
+                                            <span class="diff-down">
+                                                ▼ Rp {{ "{:,.0f}".format(row.selisih|abs) }}
+                                            </span>
+                                        {% else %}
+                                            <span style="color:#aaa">–</span>
+                                        {% endif %}
+                                    </td>
+                                    <td>
+                                        {% if row.aktual is not none %}
+                                            <span style="color:#E65100;font-weight:700">
+                                                Rp {{ "{:,.0f}".format(row.aktual) }}
+                                            </span>
+                                        {% else %}
+                                            <span style="color:#bbb;font-size:0.78rem">Belum tersedia</span>
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+            <!-- Kesimpulan otomatis -->
+            {% set rows_aktual = result.rows | selectattr('aktual', 'ne', none) | list %}
+            {% set lstm_trend = result.lstm_last - result.rows[0].lstm %}
+            {% set prop_trend = result.prop_last - result.rows[0].prophet %}
+
+            <div style="background:white;border-radius:16px;box-shadow:0 4px 16px rgba(21,101,192,0.08);padding:1.5rem;margin-top:1.5rem">
+                <h6 class="fw-bold mb-16" style="color:#0D1B2A">
+                    <i class="ph ph-file-text me-2" style="color:#1565C0"></i>Kesimpulan Hasil Prediksi
+                </h6>
+
+                <div class="row g-3">
+
+                    <!-- Tren LSTM -->
+                    <div class="col-md-4">
+                        <div style="background:rgba(21,101,192,0.05);border-radius:12px;padding:1rem;border:1px solid rgba(21,101,192,0.12);height:100%">
+                            <p style="font-size:0.72rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:8px">
+                                <i class="ph ph-brain me-1"></i>Tren LSTM
+                            </p>
+                            <p style="font-size:0.87rem;color:#333;margin:0;line-height:1.6">
+                                Selama <strong>{{ result.total }} hari</strong> ke depan, model LSTM memprediksi harga saham BRIS
+                                {% if lstm_trend > 0 %}
+                                    <span style="color:#2E7D32;font-weight:700">naik</span> sebesar
+                                    <strong style="color:#2E7D32">Rp {{ "{:,.0f}".format(lstm_trend) }}</strong>
+                                {% elif lstm_trend < 0 %}
+                                    <span style="color:#C62828;font-weight:700">turun</span> sebesar
+                                    <strong style="color:#C62828">Rp {{ "{:,.0f}".format(lstm_trend|abs) }}</strong>
+                                {% else %}
+                                    cenderung <strong>stagnan</strong>
+                                {% endif %}
+                                dari <strong>Rp {{ "{:,.0f}".format(result.rows[0].lstm) }}</strong> menjadi
+                                <strong>Rp {{ "{:,.0f}".format(result.lstm_last) }}</strong>.
+                                Rentang: <strong>Rp {{ "{:,.0f}".format(result.lstm_min) }}</strong> –
+                                <strong>Rp {{ "{:,.0f}".format(result.lstm_max) }}</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tren Prophet -->
+                    <div class="col-md-4">
+                        <div style="background:rgba(46,125,50,0.05);border-radius:12px;padding:1rem;border:1px solid rgba(46,125,50,0.12);height:100%">
+                            <p style="font-size:0.72rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:8px">
+                                <i class="ph ph-trend-up me-1"></i>Tren Prophet
+                            </p>
+                            <p style="font-size:0.87rem;color:#333;margin:0;line-height:1.6">
+                                Model Prophet memperkirakan harga
+                                {% if prop_trend > 0 %}
+                                    <span style="color:#2E7D32;font-weight:700">naik</span> sebesar
+                                    <strong style="color:#2E7D32">Rp {{ "{:,.0f}".format(prop_trend) }}</strong>
+                                {% elif prop_trend < 0 %}
+                                    <span style="color:#C62828;font-weight:700">turun</span> sebesar
+                                    <strong style="color:#C62828">Rp {{ "{:,.0f}".format(prop_trend|abs) }}</strong>
+                                {% else %}
+                                    cenderung <strong>stagnan</strong>
+                                {% endif %}
+                                dari <strong>Rp {{ "{:,.0f}".format(result.rows[0].prophet) }}</strong> menjadi
+                                <strong>Rp {{ "{:,.0f}".format(result.prop_last) }}</strong>.
+                                Rentang: <strong>Rp {{ "{:,.0f}".format(result.prop_min) }}</strong> –
+                                <strong>Rp {{ "{:,.0f}".format(result.prop_max) }}</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Perbandingan vs Aktual YF -->
+                    <div class="col-md-4">
+                        <div style="background:rgba(230,81,0,0.05);border-radius:12px;padding:1rem;border:1px solid rgba(230,81,0,0.12);height:100%">
+                            <p style="font-size:0.72rem;color:#90a4c8;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:8px">
+                                <i class="ph ph-database me-1"></i>vs Data Aktual Yahoo Finance
+                            </p>
+                            {% if result.actual_count == 0 %}
+                                <p style="font-size:0.87rem;color:#aaa;margin:0;line-height:1.6">
+                                    Data aktual Yahoo Finance belum tersedia untuk periode prediksi ini (tanggal masih di masa depan).
+                                </p>
+                            {% else %}
+                                {% set lstm_errors = [] %}
+                                {% set prop_errors = [] %}
+                                {% for r in rows_aktual %}
+                                    {% set _ = lstm_errors.append(((r.lstm - r.aktual) / r.aktual * 100)|abs) %}
+                                    {% set _ = prop_errors.append(((r.prophet - r.aktual) / r.aktual * 100)|abs) %}
+                                {% endfor %}
+                                {% set lstm_mape = (lstm_errors | sum) / (lstm_errors | length) %}
+                                {% set prop_mape = (prop_errors | sum) / (prop_errors | length) %}
+                                <p style="font-size:0.87rem;color:#333;margin:0;line-height:1.6">
+                                    Dari <strong>{{ result.actual_count }}</strong> hari yang sudah ada data aktual,
+                                    rata-rata error LSTM adalah <strong style="color:#1565C0">{{ "%.2f"|format(lstm_mape) }}%</strong>
+                                    dan Prophet <strong style="color:#2E7D32">{{ "%.2f"|format(prop_mape) }}%</strong>.
+                                    Model <strong>
+                                    {% if lstm_mape < prop_mape %}
+                                        <span style="color:#1565C0">LSTM</span>
+                                    {% elif prop_mape < lstm_mape %}
+                                        <span style="color:#2E7D32">Prophet</span>
+                                    {% else %}
+                                        keduanya setara
+                                    {% endif %}
+                                    </strong> lebih mendekati harga aktual di periode ini.
+                                </p>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    {% endif %}
+
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Preset buttons
+    function setHari(n) {
+        document.getElementById('jumlahHari').value = n;
+        document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+        event.target.classList.add('active');
+    }
+
+    // Sync active state saat input manual
+    document.getElementById('jumlahHari').addEventListener('input', function () {
+        const val = parseInt(this.value);
+        document.querySelectorAll('.preset-btn').forEach(b => {
+            b.classList.remove('active');
+            if (parseInt(b.getAttribute('onclick').match(/\d+/)[0]) === val) {
+                b.classList.add('active');
+            }
+        });
+    });
+
+    // Loading overlay saat submit
+    document.getElementById('predForm').addEventListener('submit', function () {
+        const hari = parseInt(document.getElementById('jumlahHari').value);
+        if (hari < 1 || hari > 730) {
+            alert('Jumlah hari harus antara 1 – 730.');
+            return false;
+        }
+        document.getElementById('loadingOverlay').classList.add('show');
+    });
+
+    // Grafik ApexCharts
+    {% if result %}
+    (function() {
+        var rows   = {{ result.rows | tojson }};
+        var labels = rows.map(function(r){ return r.tanggal; });
+        var lstm   = rows.map(function(r){ return r.lstm; });
+        var prop   = rows.map(function(r){ return r.prophet; });
+        var actual = rows.map(function(r){ return r.aktual; });
+        var hasActual = actual.some(function(v){ return v !== null; });
+
+        var series = [
+            { name: 'Prediksi LSTM',    data: lstm,   color: '#1565C0' },
+            { name: 'Prediksi Prophet', data: prop,   color: '#2E7D32' }
+        ];
+        if (hasActual) {
+            series.push({ name: 'Aktual Yahoo Finance', data: actual, color: '#E65100' });
+        }
+
+        var options = {
+            series: series,
+            chart: {
+                type: 'line',
+                height: 380,
+                toolbar: { show: true, offsetY: -10 },
+                zoom: { enabled: true },
+                animations: { enabled: true, speed: 600 }
+            },
+            stroke: {
+                curve: 'smooth',
+                width: [2.5, 2.5, 2],
+                dashArray: [0, 6, 0]
+            },
+            markers: { size: 0, hover: { size: 5 } },
+            xaxis: {
+                categories: labels,
+                tickAmount: Math.min(labels.length, 12),
+                labels: {
+                    rotate: -35,
+                    style: { fontSize: '0.72rem', colors: '#6c757d' }
+                }
+            },
+            yaxis: {
+                labels: {
+                    formatter: function(v){ return v ? 'Rp '+Math.round(v).toLocaleString('id-ID') : '-'; },
+                    style: { fontSize: '0.72rem', colors: '#6c757d' }
+                }
+            },
+            tooltip: {
+                shared: true,
+                y: {
+                    formatter: function(v){ return v ? 'Rp '+Math.round(v).toLocaleString('id-ID') : 'Belum tersedia'; }
+                }
+            },
+            legend: {
+                position: 'top',
+                horizontalAlign: 'left',
+                fontSize: '13px',
+                offsetY: 4
+            },
+            grid: { borderColor: '#f1f5f9', strokeDashArray: 4 }
+        };
+
+        new ApexCharts(document.querySelector('#chartPrediksi'), options).render();
+    })();
+    {% endif %}
+
+    // DataTable
+    $(document).ready(function () {
+        if ($('#tablePrediksi').length && $('#tablePrediksi tbody tr').length > 0) {
+            $('#tablePrediksi').DataTable({
+                pageLength: 30,
+                order: [[0, 'asc']],
+                language: {
+                    search       : "Cari:",
+                    lengthMenu   : "Tampilkan _MENU_ data",
+                    info         : "Menampilkan _START_ – _END_ dari _TOTAL_ data",
+                    infoEmpty    : "Tidak ada data",
+                    infoFiltered : "(difilter dari _MAX_ data)",
+                    zeroRecords  : "Tidak ada data",
+                    paginate: {
+                        first    : "&laquo;",
+                        last     : "&raquo;",
+                        next     : "&rsaquo;",
+                        previous : "&lsaquo;"
+                    }
+                },
+                columnDefs: [
+                    { targets: [5, 6], orderable: false }
+                ]
+            });
+        }
+    });
+</script>
+{% endblock %}

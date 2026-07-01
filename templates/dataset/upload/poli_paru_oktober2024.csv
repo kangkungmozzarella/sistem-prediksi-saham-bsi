@@ -1,0 +1,832 @@
+No,No.Rawat,Nama Pasien,Jenis Kelamin,Status Daftar,Umur,Poliklinik,Diagnosa Utama
+1,2024/10/01/000094,MURDANI DAMHURI ( 331604 ),Laki-Laki,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+2,2024/10/01/000156,TI AMINAH ( 303340 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+3,2024/10/01/000167,NURLAILI AR ( 253064 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+4,2024/10/01/000178,NADARIAH ( 919691 ),Perempuan,Lama,43 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+5,2024/10/01/000180,ISKANDAR SULAIMAN ( 917519 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+6,2024/10/01/000237,MURDANI ISHAK ( 429840 ),Laki-Laki,Lama,68 Th,POLI PARU,Bronchiectasis (J47)
+7,2024/10/01/000242,M YUSUF ISHAK ( 278378 ),Laki-Laki,Lama,57 Th,POLI PARU,Bronchiectasis (J47)
+8,2024/10/01/000255,T BAHARUDDIN ( 919651 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+9,2024/10/01/000277,JUMINEM ( 461337 ),Perempuan,Lama,57 Th,POLI PARU,- (-)
+10,2024/10/01/000311,RAIMAH TALEB ( 327765 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+11,2024/10/01/000315,MUHAMMAD ( 349179 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+12,2024/10/01/000334,ZAHARA ( 383998 ),Perempuan,Lama,42 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+13,2024/10/01/000342,SALMAWATI YUNUS ( 110356 ),Perempuan,Lama,47 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+14,2024/10/01/000345,TI HALIMAH ( 917063 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+15,2024/10/01/000351,MUSNADI ( 317587 ),Laki-Laki,Lama,32 Th,POLI PARU,Bronchiectasis (J47)
+16,2024/10/01/000356,M FAUZUL AZMI ( 916833 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+17,2024/10/01/000376,SALMAWATI ( 407345 ),Perempuan,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+18,2024/10/01/000402,NURASMAK ( 910667 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+19,2024/10/01/000406,NURHAYATI  ( 920909 ),Perempuan,Baru,62 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+20,2024/10/01/000415,NURMALA  ( 918828 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+21,2024/10/01/000431,FATIMAH ( 329275 ),Perempuan,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+22,2024/10/01/000432,MUAZZIN ( 919829 ),Laki-Laki,Lama,26 Th,POLI PARU,- (-)
+23,2024/10/01/000433,FARHAN ZIKRI ( 916037 ),Laki-Laki,Lama,15 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+24,2024/10/01/000434,IDAYANI A GANI ( 914699 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+25,2024/10/01/000435,SYAMSIDAR  ( 422228 ),Perempuan,Lama,61 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+26,2024/10/01/000440,AINAL MARDHIAH ( 920912 ),Laki-Laki,Baru,51 Th,POLI PARU,Bronchiectasis (J47)
+27,2024/10/01/000455,RAJA WAHYUDI ( 919542 ),Laki-Laki,Lama,24 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+28,2024/10/01/000456,MARLINA ( 917115 ),Perempuan,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+29,2024/10/01/000459,NURJANI  ( 246512 ),Perempuan,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+30,2024/10/01/000478,RAMLAH ( 460856 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+31,2024/10/01/000495,LINDA AFRA ( 915842 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+32,2024/10/01/000504,SUMARNI ( 193377 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+33,2024/10/01/000518,MUNTASAR  ( 383734 ),Laki-Laki,Lama,48 Th,POLI PARU,Bronchiectasis (J47)
+34,2024/10/01/000532,FADNIAH ( 201910 ),Perempuan,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+35,2024/10/01/000534,FADEL ( 401245 ),Laki-Laki,Lama,31 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+36,2024/10/01/000556,NURLINA ( 915201 ),Perempuan,Lama,49 Th,POLI PARU,Bronchiectasis (J47)
+37,2024/10/01/000559,M YUNUS MAHMUD ( 259337 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+38,2024/10/01/000580,FAKHRURRAZI ( 258610 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+39,2024/10/01/000592,SULAIMAN LOTTAN ( 292690 ),Laki-Laki,Lama,73 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+40,2024/10/01/000601,IRWANDI ( 406033 ),Laki-Laki,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+41,2024/10/01/000607,YUSRI ( 432191 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+42,2024/10/01/000609,RAZALI ( 180270 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+43,2024/10/01/000613,EFFENDI MUZAKKIR ( 919134 ),Laki-Laki,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+44,2024/10/01/000625,MURLINAWATI ( 917464 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+45,2024/10/01/000633,RAMLI ( 390245 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+46,2024/10/01/000640,ABDULLAH ASYEK ( 316936 ),Laki-Laki,Lama,78 Th,POLI PARU,- (-)
+47,2024/10/01/000650,ROUYANI ( 356061 ),Laki-Laki,Lama,27 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+48,2024/10/01/000653,JUANDA ( 122504 ),Laki-Laki,Lama,54 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+49,2024/10/01/000700,RAMLI M SYAM ( 920941 ),Laki-Laki,Baru,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+50,2024/10/01/000700,RAMLI M SYAM ( 920941 ),Laki-Laki,Baru,64 Th,POLI PARU,j40 (-)
+51,2024/10/01/000707,ZAKARIA ISMAIL ( 308232 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+52,2024/10/01/000714,BAIHAKI ( 920478 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+53,2024/10/02/000032,M NABIL ALFA RIDHI ( 919176 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+54,2024/10/02/000068,ABDULLAH MANYAK ( 293581 ),Laki-Laki,Lama,2024 Th,POLI PARU,- (-)
+55,2024/10/02/000070,BAHAGIA ( 140924 ),Laki-Laki,Lama,71 Th,POLI PARU,Bronchiectasis (J47)
+56,2024/10/02/000076,MISWAR ( 917757 ),Laki-Laki,Lama,39 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+57,2024/10/02/000140,ISKANDAR YUNUS ( 351612 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+58,2024/10/02/000142,RAMLI ( 273055 ),Laki-Laki,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+59,2024/10/02/000168,MAHDI ( 287512 ),Laki-Laki,Lama,65 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+60,2024/10/02/000228,ZAKARIA ISHAK ( 291423 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+61,2024/10/02/000260,MARLIAH ( 915508 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+62,2024/10/02/000291,IRFANDI IBRAHIM ( 398629 ),Laki-Laki,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+63,2024/10/02/000305,DINDA WIDIANTI ( 916457 ),Perempuan,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+64,2024/10/02/000355,NURDIN HASAN ( 144988 ),Laki-Laki,Lama,61 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+65,2024/10/02/000357,SUMARNI ( 386309 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+66,2024/10/02/000373,NURLAILI IBRAHIM ( 915778 ),Perempuan,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+67,2024/10/02/000420,LA MARITE ( 919250 ),Laki-Laki,Lama,63 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+68,2024/10/02/000430,MANFARISYAH HANAFIAH ( 403698 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+69,2024/10/02/000472,SYARIFUDDIN ( 300343 ),Laki-Laki,Lama,71 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+70,2024/10/02/000516,NURHAYATI ( 914437 ),Perempuan,Lama,59 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+71,2024/10/02/000519,MARZUKI ( 361670 ),Laki-Laki,Lama,77 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+72,2024/10/02/000522,KASMADI ( 412483 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+73,2024/10/02/000549,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+74,2024/10/02/000553,LIA FAUZAYANI ( 425028 ),Perempuan,Lama,33 Th,POLI PARU,"Acute miliary tuberculosis, unspecified (A19.2)"
+75,2024/10/02/000624,NAZIR ( 371073 ),Laki-Laki,Lama,48 Th,POLI PARU,Bronchiectasis (J47)
+76,2024/10/03/000046,IRAWATI ( 419808 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+77,2024/10/03/000063,HANIFAH ( 310497 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+78,2024/10/03/000091,TASLIM  ( 263692 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+79,2024/10/03/000099,RALIAH ASJEK ( 258992 ),Perempuan,Lama,84 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+80,2024/10/03/000107,AKLIMA ( 502489 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+81,2024/10/03/000120,M NUR ( 409246 ),Laki-Laki,Lama,66 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+82,2024/10/03/000133,NURANTIAH ( 084790 ),Perempuan,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+83,2024/10/03/000134,JASMANI ABD ( 251333 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+84,2024/10/03/000138,SULAIMAN  ( 259161 ),Laki-Laki,Lama,80 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+85,2024/10/03/000158,ABDULLAH YUSUF ( 461761 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+86,2024/10/03/000192,NURJANI UMAR ( 916393 ),Perempuan,Lama,69 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+87,2024/10/03/000197,AMINAH ( 242376 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+88,2024/10/03/000209,KHAMISAH ( 920693 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+89,2024/10/03/000221,SYARBANI ( 280133 ),Laki-Laki,Lama,2024 Th,POLI PARU,- (-)
+90,2024/10/03/000222,A BAKAR A RAHMAN ( 217205 ),Laki-Laki,Lama,89 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+91,2024/10/03/000225,MUHAMMAD RIZKI ( 249877 ),Laki-Laki,Lama,25 Th,POLI PARU,- (-)
+92,2024/10/03/000230,A YANI ( 333107 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+93,2024/10/03/000231,HASAN BASRI ZAKARIA ( 919981 ),Laki-Laki,Lama,47 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+94,2024/10/03/000262,MUHAMMAD NASHIR ( 920285 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+95,2024/10/03/000263,AINOL MARDHIAH HUSEN ( 912412 ),Perempuan,Lama,66 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+96,2024/10/03/000283,NURUL FITRIAH ( 399666 ),Perempuan,Lama,28 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+97,2024/10/03/000300,HASBI HASAN ( 917441 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+98,2024/10/03/000304,HALIMAH ( 376365 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+99,2024/10/03/000309,RUSLAN ( 916714 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+100,2024/10/03/000336,MURSYIDAH ( 918097 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+101,2024/10/03/000348,ABDUL AZIZ. AR ( 290723 ),Laki-Laki,Lama,60 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+102,2024/10/03/000351,TI AMINAH ( 241144 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+103,2024/10/03/000355,JUWOIRIAH A WAHAB ( 920707 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+104,2024/10/03/000364,NURJANAH ( 427717 ),Perempuan,Lama,58 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+105,2024/10/03/000389,ABBAS IDRIS ( 916454 ),Laki-Laki,Lama,78 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+106,2024/10/03/000395,HASAN BASRI MARZUKI ( 916333 ),Laki-Laki,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+107,2024/10/03/000426,SURYANI ( 919931 ),Perempuan,Lama,43 Th,POLI PARU,Bronchiectasis (J47)
+108,2024/10/03/000438,STARIANA ( 025214 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+109,2024/10/03/000454,TIHABSAH ( 376804 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+110,2024/10/03/000467,MUHAMMAD RIZAL ( 266649 ),Laki-Laki,Lama,32 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+111,2024/10/03/000500,MANSUR ( 918445 ),Laki-Laki,Lama,37 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+112,2024/10/03/000515,PUTRI SAFARATUN NAJWA ( 915337 ),Perempuan,Lama,11 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+113,2024/10/03/000520,AZIRAH ( 428266 ),Perempuan,Lama,62 Th,POLI PARU,- (-)
+114,2024/10/04/000024,IDRIS PATRA ( 550137 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+115,2024/10/04/000068,HASMI ISHAK ( 124063 ),Perempuan,Lama,70 Th,POLI PARU,Bronchiectasis (J47)
+116,2024/10/04/000073,ZAKARIA YUSUF ( 411319 ),Laki-Laki,Lama,83 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+117,2024/10/04/000085,ISMAIL  ( 163150 ),Laki-Laki,Lama,63 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+118,2024/10/04/000087,ZULKIFLI ( 419172 ),Laki-Laki,Lama,72 Th,POLI PARU,- (-)
+119,2024/10/04/000090,ZULKIFLI ( 184907 ),Laki-Laki,Lama,61 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+120,2024/10/04/000094,FATIMAH YUNUS ( 319544 ),Perempuan,Lama,63 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+121,2024/10/04/000097,RADIAH ( 916275 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+122,2024/10/04/000102,UQFUL AMRI ( 917449 ),Laki-Laki,Lama,25 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+123,2024/10/04/000103,HASBALLAH ABD ( 225600 ),Laki-Laki,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+124,2024/10/04/000112,RINA RIDARA ( 313067 ),Perempuan,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+125,2024/10/04/000117,RIDHWAN M ALI ( 347371 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+126,2024/10/04/000155,KHADIJAH M YUNUS ( 170372 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+127,2024/10/04/000166,KARNIATI IB ( 043866 ),Perempuan,Lama,67 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+128,2024/10/04/000188,DIAN FITTRIANA ( 416893 ),Perempuan,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+129,2024/10/04/000192,JAMALUDDIN ( 228632 ),Laki-Laki,Lama,2024 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+130,2024/10/04/000202,SYAIBIAH ( 920750 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+131,2024/10/04/000203,NURDIN IDRIS ( 371432 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+132,2024/10/04/000207,NILAWATI ( 387790 ),Perempuan,Lama,57 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+133,2024/10/04/000211,ISMUHAR ( 344263 ),Laki-Laki,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+134,2024/10/04/000218,IBNU ZAKWAN ( 419738 ),Laki-Laki,Lama,24 Th,POLI PARU,- (-)
+135,2024/10/04/000230,ROSLAINI ( 915562 ),Laki-Laki,Lama,58 Th,POLI PARU,Bronchiectasis (J47)
+136,2024/10/04/000236,RUSLI ( 379164 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+137,2024/10/04/000242,MUHAMMAD ( 001451 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+138,2024/10/04/000259,ROHANI ( 917721 ),Perempuan,Lama,69 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+139,2024/10/04/000281,ILYAS ( 051443 ),Laki-Laki,Lama,50 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+140,2024/10/04/000301,SOFYAN ( 916976 ),Laki-Laki,Lama,50 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+141,2024/10/04/000306,NURDIN KARIM ( 917154 ),Laki-Laki,Lama,55 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+142,2024/10/04/000342,ARIFUDDIN ( 418292 ),Laki-Laki,Lama,21 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+143,2024/10/04/000362,RUSLI A.GANI ( 920453 ),Laki-Laki,Lama,73 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+144,2024/10/04/000373,AZIRAH ( 428266 ),Perempuan,Lama,62 Th,POLI PARU,Asthma (J45)
+145,2024/10/04/000414,MUKHLIS ( 912532 ),Laki-Laki,Lama,52 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+146,2024/10/04/000417,MUHAMMAD JAFAR ( 332904 ),Laki-Laki,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+147,2024/10/04/000459,LATIFAH AHMAD ( 252242 ),Perempuan,Lama,77 Th,POLI PARU,"Emphysema, unspecified (J43.9)"
+148,2024/10/04/000461,FAULA RIANI SURYA PUTRI ( 921067 ),Perempuan,Baru,26 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+149,2024/10/07/000031,FAISAL ( 423474 ),Laki-Laki,Lama,47 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+150,2024/10/07/000047,AISYAH ( 402318 ),Perempuan,Lama,73 Th,POLI PARU,Bronchiectasis (J47)
+151,2024/10/07/000063,BAKISAH ( 364509 ),Laki-Laki,Lama,0 Hr,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+152,2024/10/07/000094,MAHYEDDIN ( 371649 ),Laki-Laki,Lama,55 Th,POLI PARU,- (-)
+153,2024/10/07/000180,MUHAIMIN ( 911755 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+154,2024/10/07/000190,SYUKRIADI ( 913871 ),Laki-Laki,Lama,32 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+155,2024/10/07/000198,ISMAIL YUSUF ( 224140 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+156,2024/10/07/000212,RUHANI M DAUD ( 394452 ),Laki-Laki,Lama,22 Th,POLI PARU,- (-)
+157,2024/10/07/000217,SUMARNI ( 369691 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+158,2024/10/07/000234,RAMIZA ( 180811 ),Perempuan,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+159,2024/10/07/000240,MULYADI ( 376417 ),Laki-Laki,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+160,2024/10/07/000251,RAHMAWATI ( 379816 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+161,2024/10/07/000263,M WALI HASAN ( 911074 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+162,2024/10/07/000287,MUSTAFA ( 015752 ),Laki-Laki,Lama,69 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+163,2024/10/07/000288,USMAN AHMAD ( 921106 ),Laki-Laki,Baru,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+164,2024/10/07/000288,USMAN AHMAD ( 921106 ),Laki-Laki,Baru,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+165,2024/10/07/000291,SULAIMAN TAYEB ( 913094 ),Laki-Laki,Lama,86 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+166,2024/10/07/000311,ZULKIFLI A GANI ( 920481 ),Laki-Laki,Lama,64 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+167,2024/10/07/000312,MARYANI ( 390871 ),Perempuan,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+168,2024/10/07/000324,FITRIANI ( 409456 ),Perempuan,Lama,27 Th,POLI PARU,Bronchiectasis (J47)
+169,2024/10/07/000328,MUSLEM ( 915396 ),Laki-Laki,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+170,2024/10/07/000331,DARMAWAN ( 241397 ),Laki-Laki,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+171,2024/10/07/000337,ABBAS ( 921109 ),Laki-Laki,Baru,45 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+172,2024/10/07/000370,M FAJRI ZULKIFLI ( 424407 ),Laki-Laki,Lama,24 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+173,2024/10/07/000396,NAZARUDDIN ( 340733 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+174,2024/10/07/000418,YUSNIAR ( 015566 ),Perempuan,Lama,59 Th,POLI PARU,Bronchiectasis (J47)
+175,2024/10/07/000422,BASRI ( 427713 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+176,2024/10/07/000436,MAWARDI ( 420200 ),Laki-Laki,Lama,43 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+177,2024/10/07/000443,MUKHTARUDDIN ( 919768 ),Laki-Laki,Lama,40 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+178,2024/10/07/000445,MASRIADI ( 387243 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+179,2024/10/07/000476,DEWI SAFURA ( 423064 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+180,2024/10/07/000501,AGUSRI  ( 424215 ),Laki-Laki,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+181,2024/10/07/000513,HENDRIYANI ( 459153 ),Perempuan,Lama,25 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+182,2024/10/07/000519,ZAINUDDIN ( 375160 ),Laki-Laki,Lama,52 Th,POLI PARU,Bronchiectasis (J47)
+183,2024/10/07/000521,NURAINI ( 164280 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+184,2024/10/07/000528,MARZUKI SYAMSYUDDIN ( 017493 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+185,2024/10/07/000530,SELAMET RIYADI ( 429605 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+186,2024/10/07/000537,WARDAH SUFYAN ( 399042 ),Perempuan,Lama,45 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+187,2024/10/07/000562,ZAHARA ( 429251 ),Perempuan,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+188,2024/10/07/000592,BACHTIAR ( 337499 ),Laki-Laki,Lama,58 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+189,2024/10/07/000604,NADARIAH ( 349577 ),Perempuan,Lama,45 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+190,2024/10/07/000624,ISMUDI ISMAIL ( 421704 ),Laki-Laki,Lama,54 Th,POLI PARU,Bronchiectasis (J47)
+191,2024/10/07/000631,CUT HASAN  ( 912949 ),Laki-Laki,Lama,50 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+192,2024/10/08/000135,FAKHRURRAZI ( 258610 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+193,2024/10/08/000151,NURLAILI AR ( 253064 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+194,2024/10/08/000152,ZULMILKIFLI ( 282607 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+195,2024/10/08/000164,BAIHAKI ( 920478 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+196,2024/10/08/000166,NILAWATI ( 432314 ),Perempuan,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+197,2024/10/08/000175,MURDANI ISHAK ( 429840 ),Laki-Laki,Lama,68 Th,POLI PARU,Bronchiectasis (J47)
+198,2024/10/08/000213,FADEL ( 401245 ),Laki-Laki,Lama,31 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+199,2024/10/08/000215,TI HALIMAH ( 917063 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+200,2024/10/08/000220,ISKANDAR SULAIMAN ( 917519 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+201,2024/10/08/000243,NADARIAH ( 919691 ),Perempuan,Lama,43 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+202,2024/10/08/000244,RAIMAH TALEB ( 327765 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+203,2024/10/08/000262,ZAHARA ( 383998 ),Perempuan,Lama,42 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+204,2024/10/08/000263,KARTINAH ( 269346 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+205,2024/10/08/000279,SULAIMAN ( 915105 ),Laki-Laki,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+206,2024/10/08/000302,SALMAWATI ( 407345 ),Perempuan,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+207,2024/10/08/000360,MURDANI DAMHURI ( 331604 ),Laki-Laki,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+208,2024/10/08/000365,FADNIAH ( 201910 ),Perempuan,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+209,2024/10/08/000368,SUMARNI ( 193377 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+210,2024/10/08/000370,NURASMAK ( 910667 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+211,2024/10/08/000373,SYAMSIDAR  ( 422228 ),Perempuan,Lama,61 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+212,2024/10/08/000377,AINAL MARDHIAH ( 920912 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+213,2024/10/08/000383,NUR ASMA ( 918112 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+214,2024/10/08/000396,NURMALA  ( 918828 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+215,2024/10/08/000421,TI AMINAH ( 303340 ),Perempuan,Lama,55 Th,POLI PARU,Bronchiectasis (J47)
+216,2024/10/08/000430,MULYANI ( 914185 ),Perempuan,Lama,21 Th,POLI PARU,Tuberculous peripheral lymphadenopathy (A18.2)
+217,2024/10/08/000439,ILYAS ( 920729 ),Laki-Laki,Lama,71 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+218,2024/10/08/000483,RAJA WAHYUDI ( 919542 ),Laki-Laki,Lama,24 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+219,2024/10/08/000488,NURLAILA HARUN ( 376864 ),Perempuan,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+220,2024/10/08/000493,RAMLAH ( 460856 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+221,2024/10/08/000500,JUMINEM ( 461337 ),Perempuan,Lama,57 Th,POLI PARU,Bronchiectasis (J47)
+222,2024/10/08/000503,SALMAWATI YUNUS ( 110356 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+223,2024/10/08/000508,FATIMAH ( 329275 ),Perempuan,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+224,2024/10/08/000513,FAKHRIZAL ( 344967 ),Laki-Laki,Lama,33 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+225,2024/10/08/000519,IDAYANI A GANI ( 914699 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+226,2024/10/08/000520,MURLINAWATI ( 917464 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+227,2024/10/08/000523,TI HASANAH ( 501755 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+228,2024/10/08/000526,M YUNUS MAHMUD ( 259337 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+229,2024/10/08/000531,MARYANI AR ( 408598 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+230,2024/10/08/000535,LINDA AFRA ( 915842 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+231,2024/10/08/000563,ABDULLAH BEN ( 401326 ),Laki-Laki,Lama,71 Th,POLI PARU,Bronchiectasis (J47)
+232,2024/10/08/000582,FARHAN ZIKRI ( 916037 ),Laki-Laki,Lama,16 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+233,2024/10/08/000583,TAUFIT A RAHMAN ( 920551 ),Laki-Laki,Lama,56 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+234,2024/10/08/000588,SYAMSUDDIN  ( 917974 ),Laki-Laki,Lama,56 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+235,2024/10/08/000591,NURLINA ( 915201 ),Perempuan,Lama,49 Th,POLI PARU,Bronchiectasis (J47)
+236,2024/10/08/000597,M FAUZUL AZMI ( 916833 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+237,2024/10/08/000603,RAZALI ( 180270 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+238,2024/10/08/000609,RAMLI M SYAM ( 920941 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+239,2024/10/08/000610,YUSRI ( 432191 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+240,2024/10/08/000613,JAILANI AHMAD ( 916350 ),Laki-Laki,Lama,58 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+241,2024/10/08/000621,IRWANDI ( 406033 ),Laki-Laki,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+242,2024/10/08/000623,SULAIMAN LOTTAN ( 292690 ),Laki-Laki,Lama,73 Th,POLI PARU,- (-)
+243,2024/10/08/000635,M DIAH IBRAHIM ( 411207 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+244,2024/10/08/000704,NURHAYATI ( 921211 ),Perempuan,Baru,62 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+245,2024/10/08/000712,IBRAHIM ( 921212 ),Laki-Laki,Baru,75 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+246,2024/10/08/000713,DINDA WIDIANTI ( 916457 ),Perempuan,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+247,2024/10/08/000725,JUANDA ( 122504 ),Laki-Laki,Lama,54 Th,POLI PARU,- (-)
+248,2024/10/08/000740,FATIMAH AHMAD ( 372553 ),Perempuan,Lama,71 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+249,2024/10/09/000857,ZAKARIA ISHAK ( 291423 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+250,2024/10/09/000924,UMAR ABAS ( 338667 ),Laki-Laki,Lama,49 Th,POLI PARU,Bronchiectasis (J47)
+251,2024/10/09/000925,RAMLI ( 273055 ),Laki-Laki,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+252,2024/10/09/000959,KASMADI ( 412483 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+253,2024/10/09/000996,CUT MUTIA ( 921245 ),Perempuan,Baru,35 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+254,2024/10/09/001035,ZULKARNAINI AR ( 404123 ),Laki-Laki,Lama,66 Th,POLI PARU,- (-)
+255,2024/10/09/001053,NURLAILI IBRAHIM ( 915778 ),Perempuan,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+256,2024/10/09/001113,SUMARNI ( 386309 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+257,2024/10/09/001121,MARLIAH ( 915508 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+258,2024/10/09/001127,LIA FAUZAYANI ( 425028 ),Perempuan,Lama,33 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+259,2024/10/09/001134,MISWAR ( 917757 ),Laki-Laki,Lama,39 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+260,2024/10/09/001135,ISKANDAR YUNUS ( 351612 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+261,2024/10/09/001149,MAHDI  ( 409985 ),Laki-Laki,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+262,2024/10/09/001195,MARZUKI ( 361670 ),Laki-Laki,Lama,77 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+263,2024/10/09/001197,IRFANDI IBRAHIM ( 398629 ),Laki-Laki,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+264,2024/10/09/001236,MANFARISYAH HANAFIAH ( 403698 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+265,2024/10/09/001242,MUAZZIN ( 919829 ),Laki-Laki,Lama,26 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+266,2024/10/09/001243,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+267,2024/10/09/001279,UMMI SALAMAH ( 140820 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+268,2024/10/09/001317,JAILANI AHMAD ( 916871 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+269,2024/10/09/001329,SYARIFUDDIN ( 300343 ),Laki-Laki,Lama,71 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+270,2024/10/09/001375,HABSAH HANAFIAH ( 914754 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+271,2024/10/09/001388,JALALUDDIN  ( 921266 ),Laki-Laki,Baru,81 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+272,2024/10/10/000048,IRAWATI ( 419808 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+273,2024/10/10/000085,RALIAH ASJEK ( 258992 ),Perempuan,Lama,84 Th,POLI PARU,Bronchiectasis (J47)
+274,2024/10/10/000098,NURANTIAH ( 084790 ),Perempuan,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+275,2024/10/10/000110,AKLIMA ( 502489 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+276,2024/10/10/000124,SYARBANI ( 280133 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+277,2024/10/10/000134,M NUR ( 409246 ),Laki-Laki,Lama,66 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+278,2024/10/10/000141,TASLIM  ( 263692 ),Laki-Laki,Lama,54 Th,POLI PARU,- (-)
+279,2024/10/10/000145,HASAN BASRI ZAKARIA ( 919981 ),Laki-Laki,Lama,47 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+280,2024/10/10/000159,A BAKAR A RAHMAN ( 217205 ),Laki-Laki,Lama,89 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+281,2024/10/10/000177,M DAUD ( 367433 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+282,2024/10/10/000187,AINOL MARDHIAH HUSEN ( 912412 ),Perempuan,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+283,2024/10/10/000189,HASAN BASRI MARZUKI ( 916333 ),Laki-Laki,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+284,2024/10/10/000252,TIHABSAH ( 376804 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+285,2024/10/10/000260,STARIANA ( 025214 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+286,2024/10/10/000264,MURSYIDAH ( 918097 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+287,2024/10/10/000281,HASBI HASAN ( 917441 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+288,2024/10/10/000284,HALIMAH ( 376365 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+289,2024/10/10/000288,ABDULLAH YUSUF ( 461761 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+290,2024/10/10/000350,ABDUL AZIZ. AR ( 290723 ),Laki-Laki,Lama,60 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+291,2024/10/10/000360,SUKIRNO ( 270008 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+292,2024/10/10/000364,ABBAS IDRIS ( 916454 ),Laki-Laki,Lama,78 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+293,2024/10/10/000422,MUNAWAR NYAK CUT ( 911303 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+294,2024/10/10/000444,SAFRIADI ( 429516 ),Laki-Laki,Lama,42 Th,POLI PARU,- (-)
+295,2024/10/11/000029,IDRIS PATRA ( 550137 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+296,2024/10/11/000067,HASMI ISHAK ( 124063 ),Perempuan,Lama,70 Th,POLI PARU,Bronchiectasis (J47)
+297,2024/10/11/000069,ISMAIL  ( 163150 ),Laki-Laki,Lama,63 Th,POLI PARU,Bronchiectasis (J47)
+298,2024/10/11/000086,RADIAH ( 916275 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+299,2024/10/11/000094,DIAN FITTRIANA ( 416893 ),Perempuan,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+300,2024/10/11/000098,ZULKIFLI ( 184907 ),Laki-Laki,Lama,61 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+301,2024/10/11/000102,HASBALLAH ABD ( 225600 ),Laki-Laki,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+302,2024/10/11/000103,AISYAH M ALI ( 394134 ),Perempuan,Lama,64 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+303,2024/10/11/000110,RIDHWAN M ALI ( 347371 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+304,2024/10/11/000122,SULAIMAN ALI ( 910415 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+305,2024/10/11/000137,RAZALI ( 914559 ),Laki-Laki,Lama,46 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+306,2024/10/11/000156,SYAKBAN ABDULLAH ( 916909 ),Laki-Laki,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+307,2024/10/11/000161,BAKHTIAR A BAKAR ( 303138 ),Laki-Laki,Lama,53 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+308,2024/10/11/000167,MUKTAR HUSEN ( 909264 ),Laki-Laki,Lama,67 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+309,2024/10/11/000184,KHALIL ( 272418 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+310,2024/10/11/000187,BAKHTIAR ( 375641 ),Laki-Laki,Lama,56 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+311,2024/10/11/000194,ZULKIFLI ( 419172 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+312,2024/10/11/000197,KHADIJAH M YUNUS ( 170372 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+313,2024/10/11/000198,NURMIAH AGANI ( 416102 ),Perempuan,Lama,49 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+314,2024/10/11/000207,IRZA ( 911434 ),Laki-Laki,Lama,24 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+315,2024/10/11/000236,MUHAMMAD AZMI ( 915009 ),Laki-Laki,Lama,43 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+316,2024/10/11/000245,RIDWAN ( 355475 ),Laki-Laki,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+317,2024/10/11/000250,ISMUHAR ( 344263 ),Laki-Laki,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+318,2024/10/11/000280,NURHAYATI ( 389888 ),Perempuan,Lama,36 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+319,2024/10/11/000295,FADLI AGANI ( 119368 ),Laki-Laki,Lama,43 Th,POLI PARU,Bronchiectasis (J47)
+320,2024/10/11/000301,ILYAS ( 051443 ),Laki-Laki,Lama,50 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+321,2024/10/11/000313,RUSLAN ( 916714 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+322,2024/10/11/000314,FATIMAH ( 078037 ),Perempuan,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+323,2024/10/11/000351,M NASIR HASAN ( 280629 ),Laki-Laki,Lama,62 Th,POLI PARU,Bronchiectasis (J47)
+324,2024/10/11/000384,SARMA IBRAHIM ( 428636 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+325,2024/10/11/000387,MUHAMMAD RIZAL ( 399068 ),Laki-Laki,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+326,2024/10/11/000390,MUHAMMAD YUSUF MA'IN ( 921349 ),Laki-Laki,Baru,70 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+327,2024/10/11/000418,NURDIN IDRIS ( 371432 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+328,2024/10/11/000450,LATIFAH AHMAD ( 252242 ),Perempuan,Lama,77 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+329,2024/10/14/000051,BAKISAH ( 364509 ),Laki-Laki,Lama,0 Hr,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+330,2024/10/14/000082,ROSLIANA ( 279167 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+331,2024/10/14/000093,RASYIDAH M THAEB ( 174069 ),Perempuan,Lama,63 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+332,2024/10/14/000141,SUMARNI ( 369691 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+333,2024/10/14/000142,ROHANI ( 917721 ),Perempuan,Lama,69 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+334,2024/10/14/000184,RAMIZA ( 180811 ),Perempuan,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+335,2024/10/14/000189,ZULKIFLI A GANI ( 920481 ),Laki-Laki,Lama,64 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+336,2024/10/14/000208,RUHANI M DAUD ( 394452 ),Laki-Laki,Lama,22 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+337,2024/10/14/000228,M WALI HASAN ( 911074 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+338,2024/10/14/000230,RAHMADHANI ( 299324 ),Perempuan,Lama,52 Th,POLI PARU,Bronchiectasis (J47)
+339,2024/10/14/000234,SAYUTI MURDANI ( 921404 ),Laki-Laki,Baru,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+340,2024/10/14/000262,RAHMAWATI ( 379816 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+341,2024/10/14/000270,SULAIMAN TAYEB ( 913094 ),Laki-Laki,Lama,86 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+342,2024/10/14/000273,ZULMAN ( 919976 ),Laki-Laki,Lama,55 Th,POLI PARU,- (-)
+343,2024/10/14/000274,UMMI SALAMAH ( 287123 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+344,2024/10/14/000298,YASIR AL MANAR ( 915438 ),Laki-Laki,Lama,49 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+345,2024/10/14/000299,MARYANI ( 390871 ),Perempuan,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+346,2024/10/14/000332,MASRIADI ( 387243 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+347,2024/10/14/000339,M NASIR ( 371544 ),Laki-Laki,Lama,63 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+348,2024/10/14/000389,MAWARDI ( 459101 ),Laki-Laki,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+349,2024/10/14/000393,JULISSANDI MAULANA ( 501807 ),Laki-Laki,Lama,37 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+350,2024/10/14/000404,MUNTASAR  ( 383734 ),Laki-Laki,Lama,48 Th,POLI PARU,Bronchiectasis (J47)
+351,2024/10/14/000407,BUDIYANI ( 913129 ),Perempuan,Lama,28 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+352,2024/10/14/000411,M FAJRI ZULKIFLI ( 424407 ),Laki-Laki,Lama,24 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+353,2024/10/14/000438,ASIYAH ( 910690 ),Perempuan,Lama,90 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+354,2024/10/14/000440,NURAINI ( 164280 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+355,2024/10/14/000513,MURDANI  ( 501738 ),Laki-Laki,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+356,2024/10/14/000558,ISMAIL YUSUF ( 224140 ),Laki-Laki,Lama,51 Th,POLI PARU,- (-)
+357,2024/10/14/000566,ZAHARA ( 429251 ),Perempuan,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+358,2024/10/14/000572,ISMUDI ISMAIL ( 421704 ),Laki-Laki,Lama,54 Th,POLI PARU,Bronchiectasis (J47)
+359,2024/10/14/000596,SELAMET RIYADI ( 429605 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+360,2024/10/14/000612,SYUKRIADI ( 913871 ),Laki-Laki,Lama,32 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+361,2024/10/14/000626,NAZARUDDIN ( 340733 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+362,2024/10/14/000649,NURMALISA ( 426546 ),Perempuan,Lama,24 Th,POLI PARU,Tuberculous peripheral lymphadenopathy (A18.2)
+363,2024/10/14/000655,ROUYANI ( 356061 ),Laki-Laki,Lama,27 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+364,2024/10/14/000661,SAFWANI ( 913091  ),Laki-Laki,Lama,27 Th,POLI PARU,- (-)
+365,2024/10/14/000664,MAHYEDDIN ( 371649 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+366,2024/10/14/000665,SAFWANI ( 913091  ),Laki-Laki,Lama,27 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+367,2024/10/14/000704,LUKMANUL HAKIM ( 910986 ),Laki-Laki,Lama,57 Th,POLI PARU,- (-)
+368,2024/10/15/000095,NAZLI NASAFARIL ( 055393 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+369,2024/10/15/000138,NURLAILI AR ( 253064 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+370,2024/10/15/000151,ISKANDAR SULAIMAN ( 917519 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+371,2024/10/15/000178,NURMALA  ( 918828 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+372,2024/10/15/000190,FADEL ( 401245 ),Laki-Laki,Lama,31 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+373,2024/10/15/000225,AINAL MARDHIAH ( 920912 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+374,2024/10/15/000235,NUR ASMA ( 918112 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+375,2024/10/15/000252,TI HALIMAH ( 917063 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+376,2024/10/15/000257,NENGSIH SUKARNI ( 033776 ),Perempuan,Lama,56 Th,POLI PARU,Bronchiectasis (J47)
+377,2024/10/15/000261,NILAWATI ( 432314 ),Perempuan,Lama,50 Th,POLI PARU,Bronchiectasis (J47)
+378,2024/10/15/000278,TI AMINAH ( 303340 ),Perempuan,Lama,55 Th,POLI PARU,Bronchiectasis (J47)
+379,2024/10/15/000285,MUHAMMAD ( 349179 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+380,2024/10/15/000293,RAIMAH TALEB ( 327765 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+381,2024/10/15/000299,SALMAWATI ( 407345 ),Perempuan,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+382,2024/10/15/000310,ZAHARA ( 383998 ),Perempuan,Lama,42 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+383,2024/10/15/000361,NADARIAH ( 919691 ),Perempuan,Lama,43 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+384,2024/10/15/000369,RUSLI  ( 921002 ),Laki-Laki,Lama,64 Th,POLI PARU,Bronchiectasis (J47)
+385,2024/10/15/000375,NURHAYATI  ( 920909 ),Perempuan,Lama,62 Th,POLI PARU,Bronchiectasis (J47)
+386,2024/10/15/000377,YUSRA ( 387139 ),Perempuan,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+387,2024/10/15/000384,BAIHAKI ( 920478 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+388,2024/10/15/000392,SARBARITA MANALU ( 919549 ),Laki-Laki,Lama,46 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+389,2024/10/15/000421,DARMAWAN ( 241397 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+390,2024/10/15/000428,FADNIAH ( 201910 ),Perempuan,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+391,2024/10/15/000429,SUMARNI ( 193377 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+392,2024/10/15/000435,YUSRI ISMAIL ( 417114 ),Laki-Laki,Lama,62 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+393,2024/10/15/000451,FAKHRURRAZI ( 258610 ),Laki-Laki,Lama,48 Th,POLI PARU,Insulin-dependent diabetes mellitus (E10)
+394,2024/10/15/000456,SYAMSUDDIN  ( 917974 ),Laki-Laki,Lama,56 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+395,2024/10/15/000463,IDAYANI A GANI ( 914699 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+396,2024/10/15/000464,NURLAILA HARUN ( 376864 ),Perempuan,Lama,53 Th,POLI PARU,Bronchiectasis (J47)
+397,2024/10/15/000480,NURITA ( 361761 ),Perempuan,Lama,37 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+398,2024/10/15/000495,JAILANI AHMAD ( 916350 ),Laki-Laki,Lama,58 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+399,2024/10/15/000510,M YUNUS MAHMUD ( 259337 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+400,2024/10/15/000511,NOVITA ( 394109 ),Perempuan,Lama,39 Th,POLI PARU,Bronchiectasis (J47)
+401,2024/10/15/000517,SYAMSIDAR  ( 422228 ),Perempuan,Lama,61 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+402,2024/10/15/000534,SULAIMAN LOTTAN ( 292690 ),Laki-Laki,Lama,73 Th,POLI PARU,Bronchiectasis (J47)
+403,2024/10/15/000557,TAUFIT A RAHMAN ( 920551 ),Laki-Laki,Lama,56 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+404,2024/10/15/000565,RAMLI M SYAM ( 920941 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+405,2024/10/15/000567,LINDA AFRA ( 915842 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+406,2024/10/15/000576,MULYADI ( 376417 ),Laki-Laki,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+407,2024/10/15/000601,NURLINA ( 915201 ),Perempuan,Lama,49 Th,POLI PARU,Bronchiectasis (J47)
+408,2024/10/15/000614,MARLINA ( 917115 ),Perempuan,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+409,2024/10/15/000647,FARHAN ZIKRI ( 916037 ),Laki-Laki,Lama,16 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+410,2024/10/15/000681,RAZALI ( 180270 ),Laki-Laki,Lama,70 Th,POLI PARU,- (-)
+411,2024/10/15/000683,IRWANDI ( 406033 ),Laki-Laki,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+412,2024/10/15/000733,DINDA WIDIANTI ( 916457 ),Perempuan,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+413,2024/10/15/000754,MULIANA ( 460307 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+414,2024/10/16/000062,ZAKARIA ISHAK ( 291423 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+415,2024/10/16/000072,MISWAR ( 917757 ),Laki-Laki,Lama,39 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+416,2024/10/16/000090,HANIFAH ( 310497 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+417,2024/10/16/000104,IBRAHIM ( 379379 ),Laki-Laki,Lama,70 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+418,2024/10/16/000112,RAMLI ( 273055 ),Laki-Laki,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+419,2024/10/16/000189,MURTALA ( 502078 ),Laki-Laki,Lama,49 Th,POLI PARU,- (-)
+420,2024/10/16/000205,LIA FAUZAYANI ( 425028 ),Perempuan,Lama,33 Th,POLI PARU,"Acute miliary tuberculosis, unspecified (A19.2)"
+421,2024/10/16/000229,MARLIAH ( 915508 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+422,2024/10/16/000243,JAILANI AHMAD ( 916871 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+423,2024/10/16/000259,IRFANDI IBRAHIM ( 398629 ),Laki-Laki,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+424,2024/10/16/000285,CUT MUTIA ( 921245 ),Perempuan,Lama,35 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+425,2024/10/16/000327,SUMARNI ( 386309 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+426,2024/10/16/000335,KASMADI ( 412483 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+427,2024/10/16/000343,MAHDI  ( 409985 ),Laki-Laki,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+428,2024/10/16/000375,NURHAYATI ( 921211 ),Perempuan,Lama,62 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+429,2024/10/16/000380,MANFARISYAH HANAFIAH ( 403698 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+430,2024/10/16/000400,NURLAILI IBRAHIM ( 915778 ),Perempuan,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+431,2024/10/16/000428,NURHAYATI ( 914437 ),Perempuan,Lama,59 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+432,2024/10/16/000444,USMAN AHMAD ( 921106 ),Laki-Laki,Lama,78 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+433,2024/10/16/000459,RAZALI ( 308477 ),Laki-Laki,Lama,63 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+434,2024/10/16/000467,MARZUKI ( 361670 ),Laki-Laki,Lama,77 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+435,2024/10/16/000483,ILYAS ( 920729 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+436,2024/10/16/000522,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,- (-)
+437,2024/10/16/000523,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+438,2024/10/16/000554,M NABIL ALFA RIDHI ( 919176 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+439,2024/10/16/000596,DARMONO ( 921543 ),Laki-Laki,Baru,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+440,2024/10/17/000053,IRAWATI ( 419808 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+441,2024/10/17/000092,RALIAH ASJEK ( 258992 ),Perempuan,Lama,84 Th,POLI PARU,Bronchiectasis (J47)
+442,2024/10/17/000096,KARTINAH ( 269346 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+443,2024/10/17/000102,NURANTIAH ( 084790 ),Perempuan,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+444,2024/10/17/000130,HASAN BASRI ZAKARIA ( 919981 ),Laki-Laki,Lama,47 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+445,2024/10/17/000142,NURJANI UMAR ( 916393 ),Perempuan,Lama,69 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+446,2024/10/17/000167,HASAN BASRI MARZUKI ( 916333 ),Laki-Laki,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+447,2024/10/17/000176,SYARBANI ( 280133 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+448,2024/10/17/000181,M NUR ( 409246 ),Laki-Laki,Lama,66 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+449,2024/10/17/000208,LISDARWIYANA ( 395503 ),Perempuan,Lama,56 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+450,2024/10/17/000217,M DAUD ( 367433 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+451,2024/10/17/000229,ABDULLAH YUSUF ( 461761 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+452,2024/10/17/000248,ABBAS ( 921109 ),Laki-Laki,Lama,45 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+453,2024/10/17/000268,HASBI HASAN ( 917441 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+454,2024/10/17/000282,MURSYIDAH ( 918097 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+455,2024/10/17/000303,TI AMINAH ( 241144 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+456,2024/10/17/000309,MURLINAWATI ( 917464 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+457,2024/10/17/000319,AMINAH ( 242376 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+458,2024/10/17/000324,BASRI ( 427713 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+459,2024/10/17/000326,HALIMAH ( 376365 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+460,2024/10/17/000328,AINOL MARDHIAH HUSEN ( 912412 ),Perempuan,Lama,66 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+461,2024/10/17/000349,ABDUL AZIZ. AR ( 290723 ),Laki-Laki,Lama,60 Th,POLI PARU,Bronchiectasis (J47)
+462,2024/10/17/000369,ABBAS IDRIS ( 916454 ),Laki-Laki,Lama,78 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+463,2024/10/17/000421,FATHIAH ( 911334 ),Perempuan,Lama,26 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+464,2024/10/17/000434,TIHABSAH ( 376804 ),Perempuan,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+465,2024/10/17/000437,LUKMANUL HAKIM ( 910986 ),Laki-Laki,Lama,57 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+466,2024/10/17/000463,SAFRIADI ( 429516 ),Laki-Laki,Lama,42 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+467,2024/10/17/000506,SUKIRNO ( 270008 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+468,2024/10/18/000017,IDRIS PATRA ( 550137 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+469,2024/10/18/000021,AULIA BACHTIAR ( 921237 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+470,2024/10/18/000040,NURDIN DAUD ( 277337 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+471,2024/10/18/000054,BAHAGIA ( 140924 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+472,2024/10/18/000096,DIAN FITTRIANA ( 416893 ),Perempuan,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+473,2024/10/18/000097,FATIMAH YUNUS ( 319544 ),Perempuan,Lama,63 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+474,2024/10/18/000103,ISMAIL  ( 163150 ),Laki-Laki,Lama,63 Th,POLI PARU,Bronchiectasis (J47)
+475,2024/10/18/000106,HASMI ISHAK ( 124063 ),Perempuan,Lama,70 Th,POLI PARU,Bronchiectasis (J47)
+476,2024/10/18/000107,RIDHWAN M ALI ( 347371 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+477,2024/10/18/000111,SULAIMAN ALI ( 910415 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+478,2024/10/18/000118,RADIAH ( 916275 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+479,2024/10/18/000124,HASBALLAH ABD ( 225600 ),Laki-Laki,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+480,2024/10/18/000147,ROSLAINI ( 915562 ),Laki-Laki,Lama,58 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+481,2024/10/18/000155,RUSLI ( 379164 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+482,2024/10/18/000170,JAMALUDDIN ( 228632 ),Laki-Laki,Lama,2024 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+483,2024/10/18/000171,KHADIJAH M YUNUS ( 170372 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+484,2024/10/18/000179,NURDIN KARIM ( 917154 ),Laki-Laki,Lama,55 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+485,2024/10/18/000194,M DIAH IBRAHIM ( 411207 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+486,2024/10/18/000222,ILYAS ( 051443 ),Laki-Laki,Lama,50 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+487,2024/10/18/000241,SOFYAN ( 916976 ),Laki-Laki,Lama,50 Th,POLI PARU,- (-)
+488,2024/10/18/000271,HENDRIYANI ( 459153 ),Perempuan,Lama,25 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+489,2024/10/18/000294,FADLI AGANI ( 119368 ),Laki-Laki,Lama,43 Th,POLI PARU,Bronchiectasis (J47)
+490,2024/10/18/000297,MUHAMMAD JAFAR ( 332904 ),Laki-Laki,Lama,51 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+491,2024/10/18/000298,MUHAMMAD JAFAR ( 332904 ),Laki-Laki,Lama,51 Th,POLI PARU,- (-)
+492,2024/10/18/000316,ARIFUDDIN ( 418292 ),Laki-Laki,Lama,21 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+493,2024/10/18/000325,RUSLAN ( 916714 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+494,2024/10/18/000338,RIDWAN ( 355475 ),Laki-Laki,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+495,2024/10/18/000341,NURHAYATI ( 389888 ),Perempuan,Lama,36 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+496,2024/10/18/000345,USMANI ( 412877 ),Laki-Laki,Lama,54 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+497,2024/10/18/000369,MAWARDI ( 420200 ),Laki-Laki,Lama,43 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+498,2024/10/18/000378,MUKHLIS ( 912532 ),Laki-Laki,Lama,52 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+499,2024/10/18/000379,BASYIRUDDIN ( 921088 ),Laki-Laki,Lama,64 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+500,2024/10/18/000397,MURSYIDAH ( 259616 ),Laki-Laki,Lama,74 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+501,2024/10/18/000447,RUSLI A.GANI ( 920453 ),Laki-Laki,Lama,73 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+502,2024/10/18/000470,LATIFAH AHMAD ( 252242 ),Perempuan,Lama,77 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+503,2024/10/21/000042,YUNI BAZILLA ( 392187 ),Perempuan,Lama,27 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+504,2024/10/21/000098,RUHANI M DAUD ( 394452 ),Laki-Laki,Lama,22 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+505,2024/10/21/000177,MASRIADI ( 387243 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+506,2024/10/21/000187,ISMAIL YUSUF ( 224140 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+507,2024/10/21/000191,ZULKIFLI A GANI ( 920481 ),Laki-Laki,Lama,64 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+508,2024/10/21/000195,BAKISAH ( 364509 ),Laki-Laki,Lama,0 Hr,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+509,2024/10/21/000199,SANDI NAZARA ( 921510 ),Perempuan,Lama,42 Th,POLI PARU,- (-)
+510,2024/10/21/000243,RAHMAWATI ( 379816 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+511,2024/10/21/000245,NADARIAH ( 349577 ),Perempuan,Lama,45 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+512,2024/10/21/000258,SYUKRIADI ( 913871 ),Laki-Laki,Lama,32 Th,POLI PARU,Bronchiectasis (J47)
+513,2024/10/21/000263,ROHANI ( 917721 ),Perempuan,Lama,69 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+514,2024/10/21/000269,M WALI HASAN ( 911074 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+515,2024/10/21/000274,SELAMET RIYADI ( 429605 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+516,2024/10/21/000298,MUSLEM ( 915396 ),Laki-Laki,Lama,36 Th,POLI PARU,Bronchiectasis (J47)
+517,2024/10/21/000305,ZULMAN ( 919976 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+518,2024/10/21/000332,MUAZZIN ( 919829 ),Laki-Laki,Lama,27 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+519,2024/10/21/000335,RAMIZA ( 180811 ),Perempuan,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+520,2024/10/21/000348,AGUSRI  ( 424215 ),Laki-Laki,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+521,2024/10/21/000361,ASIYAH ( 910690 ),Perempuan,Lama,90 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+522,2024/10/21/000381,M NUR  ( 354272 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+523,2024/10/21/000385,MARYATI ( 379225 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+524,2024/10/21/000398,AIYUB ( 921238 ),Laki-Laki,Lama,29 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+525,2024/10/21/000403,HAIDAR KHAWA RIZMI ( 359770 ),Laki-Laki,Lama,23 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+526,2024/10/21/000424,YUSNIAR ( 015566 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+527,2024/10/21/000434,MUHAMMAD NUR ( 319934 ),Laki-Laki,Lama,67 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+528,2024/10/21/000454,MURDANI  ( 501738 ),Laki-Laki,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+529,2024/10/21/000478,NURAINI ( 164280 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+530,2024/10/22/000068,NAZLI NASAFARIL ( 055393 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+531,2024/10/22/000143,NURLAILI AR ( 253064 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+532,2024/10/22/000156,FADEL ( 401245 ),Laki-Laki,Lama,31 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+533,2024/10/22/000158,ISKANDAR SULAIMAN ( 917519 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+534,2024/10/22/000195,AINAL MARDHIAH ( 920912 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+535,2024/10/22/000210,FAKHRURRAZI ( 258610 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+536,2024/10/22/000228,NUR ASMA ( 918112 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+537,2024/10/22/000231,TI HALIMAH ( 917063 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+538,2024/10/22/000238,AHMAD PURNAWI ( 919492 ),Laki-Laki,Lama,46 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+539,2024/10/22/000243,JAMALIAH ( 321157 ),Perempuan,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+540,2024/10/22/000247,RIZWANDA ( 056291 ),Laki-Laki,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+541,2024/10/22/000256,ZULMILKIFLI ( 282607 ),Laki-Laki,Lama,54 Th,POLI PARU,- (-)
+542,2024/10/22/000265,RAIMAH TALEB ( 327765 ),Perempuan,Lama,57 Th,POLI PARU,- (-)
+543,2024/10/22/000279,ZAHARA ( 383998 ),Perempuan,Lama,42 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+544,2024/10/22/000282,NENGSIH SUKARNI ( 033776 ),Perempuan,Lama,56 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+545,2024/10/22/000289,SULAIMAN LOTTAN ( 292690 ),Laki-Laki,Lama,73 Th,POLI PARU,Bronchiectasis (J47)
+546,2024/10/22/000300,SALMAWATI ( 407345 ),Perempuan,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+547,2024/10/22/000312,RUSLI  ( 921002 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+548,2024/10/22/000326,RAMLAH ( 460856 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+549,2024/10/22/000329,KASMADI ( 412483 ),Laki-Laki,Lama,54 Th,POLI PARU,- (-)
+550,2024/10/22/000341,MUKSAL ( 921744 ),Laki-Laki,Baru,35 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+551,2024/10/22/000343,MUHAMMAD ( 349179 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+552,2024/10/22/000345,NADARIAH ( 919691 ),Perempuan,Lama,43 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+553,2024/10/22/000352,MARYANI AR ( 408598 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+554,2024/10/22/000365,NURASMAK ( 910667 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+555,2024/10/22/000379,DARMAWAN ( 241397 ),Laki-Laki,Lama,55 Th,POLI PARU,- (-)
+556,2024/10/22/000387,TI AMINAH ( 303340 ),Perempuan,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+557,2024/10/22/000397,TAUFIT A RAHMAN ( 920551 ),Laki-Laki,Lama,56 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+558,2024/10/22/000406,T RINALDI ( 424089 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+559,2024/10/22/000423,NURHAYATI A GANI ( 380930 ),Perempuan,Lama,63 Th,POLI PARU,- (-)
+560,2024/10/22/000433,SALMAWATI YUNUS ( 110356 ),Perempuan,Lama,47 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+561,2024/10/22/000435,FADNIAH ( 201910 ),Perempuan,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+562,2024/10/22/000437,SUMARNI ( 193377 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+563,2024/10/22/000447,ZAINUDDIN ( 375160 ),Laki-Laki,Lama,52 Th,POLI PARU,Bronchiectasis (J47)
+564,2024/10/22/000451,NURLAILA HARUN ( 376864 ),Perempuan,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+565,2024/10/22/000455,FAKHRIZAL ( 344967 ),Laki-Laki,Lama,33 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+566,2024/10/22/000459,TI HASANAH ( 501755 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+567,2024/10/22/000476,NOVITA ( 394109 ),Perempuan,Lama,39 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+568,2024/10/22/000483,IDAYANI A GANI ( 914699 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+569,2024/10/22/000492,CUT NANDA SARI ( 460496 ),Perempuan,Lama,25 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+570,2024/10/22/000496,M SALEH ( 921746 ),Laki-Laki,Baru,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+571,2024/10/22/000501,JAILANI AHMAD ( 916350 ),Laki-Laki,Lama,58 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+572,2024/10/22/000505,FATIMAH ( 329275 ),Perempuan,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+573,2024/10/22/000518,LINDA AFRA ( 915842 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+574,2024/10/22/000521,NURLINA ( 915201 ),Perempuan,Lama,49 Th,POLI PARU,Bronchiectasis (J47)
+575,2024/10/22/000522,FARHAN ZIKRI ( 916037 ),Laki-Laki,Lama,16 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+576,2024/10/22/000548,RAJA WAHYUDI ( 919542 ),Laki-Laki,Lama,25 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+577,2024/10/22/000553,SULAIMAN ( 915105 ),Laki-Laki,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+578,2024/10/22/000554,RAMLI M SYAM ( 920941 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+579,2024/10/22/000563,MULYADI ( 376417 ),Laki-Laki,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+580,2024/10/22/000565,RATNA ( 261632 ),Perempuan,Lama,23 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+581,2024/10/22/000576,SULAIMAN ( 921753 ),Laki-Laki,Baru,58 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+582,2024/10/22/000579,IRWADI ( 921754 ),Laki-Laki,Baru,62 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+583,2024/10/22/000588,NURDIN IDRIS ( 371432 ),Laki-Laki,Lama,54 Th,POLI PARU,- (-)
+584,2024/10/22/000631,IRWANDI ( 406033 ),Laki-Laki,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+585,2024/10/22/000632,RAZALI ( 180270 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+586,2024/10/22/000636,DINDA WIDIANTI ( 916457 ),Perempuan,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+587,2024/10/22/000641,ZAKARIA ISMAIL ( 308232 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+588,2024/10/22/000667,YUSRI ( 432191 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+589,2024/10/22/000668,M YUNUS MAHMUD ( 259337 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+590,2024/10/22/000686,ZARATU FARSIA HUMAIRA ( 918050 ),Perempuan,Lama,18 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+591,2024/10/23/000042,M NABIL ALFA RIDHI ( 919176 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+592,2024/10/23/000093,MISWAR ( 917757 ),Laki-Laki,Lama,39 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+593,2024/10/23/000099,MAHYEDDIN ( 371649 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+594,2024/10/23/000143,UMMI SALAMAH ( 140820 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+595,2024/10/23/000151,RAMLI ( 273055 ),Laki-Laki,Lama,43 Th,POLI PARU,- (-)
+596,2024/10/23/000189,JAMALUDDIN ( 119101 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+597,2024/10/23/000226,LIA FAUZAYANI ( 425028 ),Perempuan,Lama,33 Th,POLI PARU,"Acute miliary tuberculosis, unspecified (A19.2)"
+598,2024/10/23/000230,MARLIAH ( 915508 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+599,2024/10/23/000254,IRFANDI IBRAHIM ( 398629 ),Laki-Laki,Lama,51 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+600,2024/10/23/000290,SARMA IBRAHIM ( 428636 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+601,2024/10/23/000321,USMAN AHMAD ( 921106 ),Laki-Laki,Lama,78 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+602,2024/10/23/000327,KASMADI ( 412483 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+603,2024/10/23/000328,NURMA ( 921790 ),Perempuan,Baru,40 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+604,2024/10/23/000361,CUT MUTIA ( 921245 ),Perempuan,Lama,35 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+605,2024/10/23/000365,M YUNUS YUSUF ( 921794 ),Laki-Laki,Baru,60 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+606,2024/10/23/000370,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+607,2024/10/23/000417,NURLAILI IBRAHIM ( 915778 ),Perempuan,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+608,2024/10/23/000423,MUSTAFA ( 015752 ),Laki-Laki,Lama,69 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+609,2024/10/23/000436,MANFARISYAH HANAFIAH ( 403698 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+610,2024/10/23/000484,NURHAYATI ( 921211 ),Perempuan,Lama,62 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+611,2024/10/23/000515,SYARIFUDDIN ( 300343 ),Laki-Laki,Lama,71 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+612,2024/10/23/000520,FIRDAUS ( 910518 ),Laki-Laki,Lama,18 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+613,2024/10/24/000052,ABDULLAH BEN ( 401326 ),Laki-Laki,Lama,71 Th,POLI PARU,Bronchiectasis (J47)
+614,2024/10/24/000065,IRAWATI ( 419808 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+615,2024/10/24/000102,KARTINAH ( 269346 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+616,2024/10/24/000106,SULAIMAN  ( 259161 ),Laki-Laki,Lama,80 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+617,2024/10/24/000107,AKLIMA ( 502489 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+618,2024/10/24/000110,MAIMUN SALEH ( 393024 ),Laki-Laki,Lama,68 Th,POLI PARU,- (-)
+619,2024/10/24/000115,TASLIM  ( 263692 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+620,2024/10/24/000120,NURANTIAH ( 084790 ),Perempuan,Lama,43 Th,POLI PARU,Other peripheral vertigo (H81.3)
+621,2024/10/24/000143,M NUR ( 409246 ),Laki-Laki,Lama,66 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+622,2024/10/24/000154,MURLINAWATI ( 917464 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+623,2024/10/24/000166,LISDARWIYANA ( 395503 ),Perempuan,Lama,56 Th,POLI PARU,- (-)
+624,2024/10/24/000195,NURJANI UMAR ( 916393 ),Perempuan,Lama,69 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+625,2024/10/24/000197,JASMANI ABD ( 251333 ),Perempuan,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+626,2024/10/24/000201,HASAN BASRI MARZUKI ( 916333 ),Laki-Laki,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+627,2024/10/24/000204,SUMARNI ( 386309 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+628,2024/10/24/000208,A BAKAR A RAHMAN ( 217205 ),Laki-Laki,Lama,89 Th,POLI PARU,- (-)
+629,2024/10/24/000224,HASBI HASAN ( 917441 ),Laki-Laki,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+630,2024/10/24/000235,SYARBANI ( 280133 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+631,2024/10/24/000253,AMINAH ( 242376 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+632,2024/10/24/000256,HASAN BASRI ZAKARIA ( 919981 ),Laki-Laki,Lama,47 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+633,2024/10/24/000287,MUKHTARUDDIN ( 919768 ),Laki-Laki,Lama,40 Th,POLI PARU,Bronchiectasis (J47)
+634,2024/10/24/000292,NURLAILA UMAR ( 410153 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+635,2024/10/24/000306,YUSRIAH ( 122585 ),Perempuan,Lama,56 Th,POLI PARU,Bronchiectasis (J47)
+636,2024/10/24/000321,MURSYIDAH ( 918097 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+637,2024/10/24/000324,NURLISA ( 393246 ),Perempuan,Lama,22 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+638,2024/10/24/000362,AINOL MARDHIAH HUSEN ( 912412 ),Perempuan,Lama,66 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+639,2024/10/24/000366,BASRI ( 427713 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+640,2024/10/24/000373,TIHABSAH ( 376804 ),Perempuan,Lama,54 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+641,2024/10/24/000374,ABDUL AZIZ. AR ( 290723 ),Laki-Laki,Lama,60 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+642,2024/10/24/000407,ABBAS IDRIS ( 916454 ),Laki-Laki,Lama,78 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+643,2024/10/24/000425,LUKMANUL HAKIM ( 910986 ),Laki-Laki,Lama,57 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+644,2024/10/24/000427,SAFRIADI ( 429516 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+645,2024/10/24/000501,SUKIRNO ( 270008 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+646,2024/10/24/000505,NURDIN ( 362253 ),Laki-Laki,Lama,94 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+647,2024/10/24/000506,MUHAMMAD DAUD ( 344267 ),Laki-Laki,Lama,77 Th,POLI PARU,Bronchiectasis (J47)
+648,2024/10/25/000024,AULIA BACHTIAR ( 921237 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+649,2024/10/25/000028,NURDIN DAUD ( 277337 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+650,2024/10/25/000033,RASIDAH ( 380755 ),Perempuan,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+651,2024/10/25/000039,FAISAL ( 423474 ),Laki-Laki,Lama,47 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+652,2024/10/25/000077,BAHAGIA ( 140924 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+653,2024/10/25/000103,BAKHTIAR A BAKAR ( 303138 ),Laki-Laki,Lama,53 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+654,2024/10/25/000104,KHALIL ( 272418 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+655,2024/10/25/000105,ISMAIL  ( 163150 ),Laki-Laki,Lama,63 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+656,2024/10/25/000116,MUKTAR HUSEN ( 909264 ),Laki-Laki,Lama,67 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+657,2024/10/25/000135,RIDHWAN M ALI ( 347371 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+658,2024/10/25/000136,IRZA ( 911434 ),Laki-Laki,Lama,24 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+659,2024/10/25/000141,SULAIMAN ALI ( 910415 ),Laki-Laki,Lama,78 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+660,2024/10/25/000153,RUSLI ( 379164 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+661,2024/10/25/000164,RAZALI ( 914559 ),Laki-Laki,Lama,46 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+662,2024/10/25/000168,RALIAH ASJEK ( 258992 ),Perempuan,Lama,84 Th,POLI PARU,Bronchiectasis (J47)
+663,2024/10/25/000172,RADIAH ( 916275 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+664,2024/10/25/000179,HASBALLAH ABD ( 225600 ),Laki-Laki,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+665,2024/10/25/000185,SYAKBAN ABDULLAH ( 916909 ),Laki-Laki,Lama,38 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+666,2024/10/25/000191,JAMALUDDIN ( 228632 ),Laki-Laki,Lama,2024 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+667,2024/10/25/000192,BAKHTIAR ( 375641 ),Laki-Laki,Lama,56 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+668,2024/10/25/000193,KHADIJAH M YUNUS ( 170372 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+669,2024/10/25/000198,ROSLAINI ( 915562 ),Laki-Laki,Lama,58 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+670,2024/10/25/000199,ZULKARNAIN ( 916007 ),Laki-Laki,Lama,46 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+671,2024/10/25/000220,ISMUHAR ( 344263 ),Laki-Laki,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+672,2024/10/25/000222,KARNIATI IB ( 043866 ),Perempuan,Lama,67 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+673,2024/10/25/000276,MUHAMMAD NAZIR ( 921478 ),Laki-Laki,Lama,29 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+674,2024/10/25/000279,MUHAMMAD AZMI ( 915009 ),Laki-Laki,Lama,43 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+675,2024/10/25/000286,NURHAYATI ( 389888 ),Perempuan,Lama,36 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+676,2024/10/25/000318,M NASIR ( 371544 ),Laki-Laki,Lama,63 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+677,2024/10/25/000326,MARYANI ( 382594 ),Perempuan,Lama,49 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+678,2024/10/25/000342,RIDWAN ( 355475 ),Laki-Laki,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+679,2024/10/25/000346,ZULKIFLI ( 419172 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+680,2024/10/25/000361,ZULKARNAINI AR ( 404123 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+681,2024/10/25/000375,ZAKARIA YUSUF ( 411319 ),Laki-Laki,Lama,83 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+682,2024/10/25/000395,ILYAS ( 051443 ),Laki-Laki,Lama,50 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+683,2024/10/25/000404,RUSLAN ( 916714 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+684,2024/10/25/000430,MAWARDI ( 420200 ),Laki-Laki,Lama,43 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+685,2024/10/25/000473,MUHAMMAD RIZAL ( 399068 ),Laki-Laki,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+686,2024/10/25/000493,LATIFAH AHMAD ( 252242 ),Perempuan,Lama,77 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+687,2024/10/25/000506,ROUYANI ( 356061 ),Laki-Laki,Lama,27 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+688,2024/10/28/000082,BAKISAH ( 364509 ),Laki-Laki,Lama,0 Hr,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+689,2024/10/28/000122,SANDI NAZARA ( 921510 ),Perempuan,Lama,42 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+690,2024/10/28/000135,NAZARIAH RAMLI ( 203353 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+691,2024/10/28/000179,ROSLIANA ( 279167 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+692,2024/10/28/000223,ROHAMA ( 914438 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+693,2024/10/28/000230,SULAIMAN TAYEB ( 913094 ),Laki-Laki,Lama,86 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+694,2024/10/28/000238,ISMAIL YUSUF ( 224140 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+695,2024/10/28/000239,RAHMADHANI ( 299324 ),Perempuan,Lama,52 Th,POLI PARU,Bronchiectasis (J47)
+696,2024/10/28/000243,ZULKIFLI A GANI ( 920481 ),Laki-Laki,Lama,64 Th,POLI PARU,"Benign neoplasm, bronchus and lung (D14.3)"
+697,2024/10/28/000265,RAHMAWATI ( 379816 ),Perempuan,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+698,2024/10/28/000267,AZHARI M.ALI ( 197736 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+699,2024/10/28/000274,BASRI IDRIS ( 268480 ),Laki-Laki,Lama,62 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+700,2024/10/28/000276,ZULMAN ( 919976 ),Laki-Laki,Lama,55 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+701,2024/10/28/000328,MUSLEM ( 915396 ),Laki-Laki,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+702,2024/10/28/000331,FITRIANI ( 409456 ),Perempuan,Lama,27 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+703,2024/10/28/000359,SELAMET RIYADI ( 429605 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+704,2024/10/28/000360,IDRIS PATRA ( 550137 ),Laki-Laki,Lama,72 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+705,2024/10/28/000366,BUDIYANI ( 913129 ),Perempuan,Lama,28 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+706,2024/10/28/000368,SAIFANNUR ( 422586 ),Laki-Laki,Lama,47 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+707,2024/10/28/000386,AGUSRI  ( 424215 ),Laki-Laki,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+708,2024/10/28/000435,M YUNUS ISMAIL ( 376431 ),Laki-Laki,Lama,64 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+709,2024/10/28/000441,ELIWARNI ( 166081 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+710,2024/10/28/000455,MUNAWAR NYAK CUT ( 911303 ),Laki-Laki,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+711,2024/10/28/000460,NILAWATI ( 910942 ),Perempuan,Lama,52 Th,POLI PARU,Bronchiectasis (J47)
+712,2024/10/28/000515,UMAR ARAHMAN ( 365734 ),Laki-Laki,Lama,76 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+713,2024/10/28/000573,MURDANI  ( 501738 ),Laki-Laki,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+714,2024/10/28/000585,HAIDAR KHAWA RIZMI ( 359770 ),Laki-Laki,Lama,23 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+715,2024/10/28/000596,AIYUB ( 921238 ),Laki-Laki,Lama,29 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+716,2024/10/29/000083,NAZLI NASAFARIL ( 055393 ),Laki-Laki,Lama,55 Th,POLI PARU,- (-)
+717,2024/10/29/000138,IDRIS PATRA ( 550137 ),Laki-Laki,Lama,72 Th,POLI PARU,- (-)
+718,2024/10/29/000146,NURLAILI AR ( 253064 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+719,2024/10/29/000161,ISKANDAR SULAIMAN ( 917519 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+720,2024/10/29/000217,TI HALIMAH ( 917063 ),Perempuan,Lama,65 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+721,2024/10/29/000234,MUHAMMAD ( 349179 ),Laki-Laki,Lama,66 Th,POLI PARU,Bronchiectasis (J47)
+722,2024/10/29/000245,NUR ASMA ( 918112 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+723,2024/10/29/000253,AINAL MARDHIAH ( 920912 ),Laki-Laki,Lama,51 Th,POLI PARU,Bronchiectasis (J47)
+724,2024/10/29/000276,MURDANI ISHAK ( 429840 ),Laki-Laki,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+725,2024/10/29/000277,NILAWATI ( 432314 ),Perempuan,Lama,50 Th,POLI PARU,- (-)
+726,2024/10/29/000279,JAMALIAH ( 321157 ),Perempuan,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+727,2024/10/29/000283,ZULMILKIFLI ( 282607 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+728,2024/10/29/000293,SALMAWATI ( 407345 ),Perempuan,Lama,36 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+729,2024/10/29/000300,RUHANI M DAUD ( 394452 ),Laki-Laki,Lama,22 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+730,2024/10/29/000322,NURUL FITRIAH ( 399666 ),Perempuan,Lama,28 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+731,2024/10/29/000336,T RINALDI ( 424089 ),Laki-Laki,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+732,2024/10/29/000340,ZAHARA ( 383998 ),Perempuan,Lama,42 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+733,2024/10/29/000347,NENGSIH SUKARNI ( 033776 ),Perempuan,Lama,56 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+734,2024/10/29/000378,TAUFIT A RAHMAN ( 920551 ),Laki-Laki,Lama,56 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+735,2024/10/29/000413,SYAMSIDAR  ( 422228 ),Perempuan,Lama,61 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+736,2024/10/29/000418,RUSLI  ( 921002 ),Laki-Laki,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+737,2024/10/29/000432,BAIHAKI ( 920478 ),Laki-Laki,Lama,50 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+738,2024/10/29/000450,M WALI HASAN ( 911074 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+739,2024/10/29/000456,NADARIAH ( 919691 ),Perempuan,Lama,43 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+740,2024/10/29/000464,DARMAWAN ( 241397 ),Laki-Laki,Lama,55 Th,POLI PARU,- (-)
+741,2024/10/29/000466,RAIMAH TALEB ( 327765 ),Perempuan,Lama,57 Th,POLI PARU,- (-)
+742,2024/10/29/000471,NURASMAK ( 910667 ),Perempuan,Lama,51 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+743,2024/10/29/000472,M SALEH ( 921746 ),Laki-Laki,Lama,48 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+744,2024/10/29/000478,SALMAWATI YUNUS ( 110356 ),Perempuan,Lama,47 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+745,2024/10/29/000479,FATIMAH ( 329275 ),Perempuan,Lama,68 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+746,2024/10/29/000497,SUMARNI ( 193377 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+747,2024/10/29/000498,IDAYANI A GANI ( 914699 ),Perempuan,Lama,52 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+748,2024/10/29/000502,FADNIAH ( 201910 ),Perempuan,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+749,2024/10/29/000511,MULIANA ( 460307 ),Perempuan,Lama,47 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+750,2024/10/29/000512,JAILANI AHMAD ( 916350 ),Laki-Laki,Lama,58 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+751,2024/10/29/000524,RAMLI ( 390245 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+752,2024/10/29/000532,FARHAN ZIKRI ( 916037 ),Laki-Laki,Lama,16 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+753,2024/10/29/000536,CUT NANDA SARI ( 460496 ),Perempuan,Lama,25 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+754,2024/10/29/000539,SULAIMAN ( 921753 ),Laki-Laki,Lama,58 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+755,2024/10/29/000565,MULYADI ( 376417 ),Laki-Laki,Lama,53 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+756,2024/10/29/000572,YUSNIAR ( 393570 ),Perempuan,Lama,46 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+757,2024/10/29/000573,UMAR YACOB ( 282374 ),Laki-Laki,Lama,62 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+758,2024/10/29/000590,LINDA AFRA ( 915842 ),Perempuan,Lama,44 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+759,2024/10/29/000591,SYAMSUDDIN  ( 917974 ),Laki-Laki,Lama,56 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+760,2024/10/29/000595,M YUNUS MAHMUD ( 259337 ),Laki-Laki,Lama,68 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+761,2024/10/29/000596,RAMLI M SYAM ( 920941 ),Laki-Laki,Lama,64 Th,POLI PARU,Bronchiectasis (J47)
+762,2024/10/29/000600,NURLINA ( 915201 ),Perempuan,Lama,49 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+763,2024/10/29/000607,DINDA WIDIANTI ( 916457 ),Perempuan,Lama,21 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+764,2024/10/29/000611,RATNA ( 261632 ),Perempuan,Lama,23 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+765,2024/10/29/000635,IRWANDI ( 406033 ),Laki-Laki,Lama,34 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+766,2024/10/29/000636,RAZALI ( 180270 ),Laki-Laki,Lama,70 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+767,2024/10/29/000677,YUSRI ( 432191 ),Laki-Laki,Lama,59 Th,POLI PARU,Bronchiectasis (J47)
+768,2024/10/29/000688,IBRAHIM ( 383536 ),Laki-Laki,Lama,44 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+769,2024/10/30/000051,M NABIL ALFA RIDHI ( 919176 ),Laki-Laki,Lama,19 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+770,2024/10/30/000097,MISWAR ( 917757 ),Laki-Laki,Lama,39 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+771,2024/10/30/000103,ZAKARIA ISHAK ( 291423 ),Laki-Laki,Lama,54 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+772,2024/10/30/000104,KHAIRAN YUSNIAR ( 266578 ),Perempuan,Lama,57 Th,POLI PARU,- (-)
+773,2024/10/30/000140,RAMLI ( 273055 ),Laki-Laki,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+774,2024/10/30/000142,JAILANI AHMAD ( 916871 ),Laki-Laki,Lama,64 Th,POLI PARU,"Low back pain, lumbosacral region (M54.57)"
+775,2024/10/30/000181,UMMI SALAMAH ( 140820 ),Perempuan,Lama,59 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+776,2024/10/30/000231,MARLIAH ( 915508 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+777,2024/10/30/000260,DARMONO ( 921543 ),Laki-Laki,Lama,61 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+778,2024/10/30/000304,IRFANDI IBRAHIM ( 398629 ),Laki-Laki,Lama,51 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+779,2024/10/30/000318,ROSMANI UMAR ( 242556 ),Perempuan,Lama,64 Th,POLI PARU,"Pneumonia, organism unspecified (J18)"
+780,2024/10/30/000319,NURLAILI IBRAHIM ( 915778 ),Perempuan,Lama,61 Th,POLI PARU,- (-)
+781,2024/10/30/000353,USMAN UMAR ( 252765 ),Laki-Laki,Lama,70 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+782,2024/10/30/000371,MUAZZIN ( 919829 ),Laki-Laki,Lama,27 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+783,2024/10/30/000394,MUNAR ( 913889 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+784,2024/10/30/000403,FIRDAUS ( 910518 ),Laki-Laki,Lama,18 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+785,2024/10/30/000405,RAZALI ( 308477 ),Laki-Laki,Lama,63 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+786,2024/10/30/000429,M YUNUS YUSUF ( 921794 ),Laki-Laki,Lama,60 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+787,2024/10/30/000443,EFFENDI MUZAKKIR ( 919134 ),Laki-Laki,Lama,40 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+788,2024/10/30/000444,NURMA ( 921790 ),Perempuan,Lama,40 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+789,2024/10/30/000529,M YUNUS ( 917224 ),Laki-Laki,Lama,53 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+790,2024/10/30/000534,AMINAH ( 416738 ),Perempuan,Lama,50 Th,POLI PARU,Asthma (J45)
+791,2024/10/30/000555,NURHAYATI ( 921211 ),Perempuan,Lama,62 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+792,2024/10/30/000569,YURLITA ( 205270 ),Perempuan,Lama,28 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+793,2024/10/30/000584,UMMI SALAMAH ( 299158 ),Perempuan,Lama,89 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+794,2024/10/30/000588,NURHAYATI ( 914437 ),Perempuan,Lama,59 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+795,2024/10/30/000621,NADARIAH ( 349577 ),Perempuan,Lama,45 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+796,2024/10/30/000643,NURDIN ( 922074 ),Laki-Laki,Baru,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+797,2024/10/31/000038,ABDULLAH BEN ( 401326 ),Laki-Laki,Lama,71 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+798,2024/10/31/000051,LUKMANUL HAKIM ( 910986 ),Laki-Laki,Lama,57 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+799,2024/10/31/000076,IRAWATI ( 419808 ),Perempuan,Lama,55 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+800,2024/10/31/000090,TASLIM  ( 263692 ),Laki-Laki,Lama,54 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+801,2024/10/31/000102,SYARIFUDDIN ( 300343 ),Laki-Laki,Lama,71 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+802,2024/10/31/000114,NURANTIAH ( 084790 ),Perempuan,Lama,43 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+803,2024/10/31/000121,AISYAH M ALI ( 394134 ),Perempuan,Lama,64 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+804,2024/10/31/000122,DAHLAN ( 358681 ),Laki-Laki,Lama,71 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+805,2024/10/31/000150,M NUR ( 409246 ),Laki-Laki,Lama,66 Th,POLI PARU,- (-)
+806,2024/10/31/000166,NURJANI UMAR ( 916393 ),Perempuan,Lama,69 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+807,2024/10/31/000177,SUMARNI ( 386309 ),Perempuan,Lama,59 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+808,2024/10/31/000192,NURIAH BASYAH ( 922094 ),Perempuan,Baru,74 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+809,2024/10/31/000194,HASAN BASRI MARZUKI ( 916333 ),Laki-Laki,Lama,41 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+810,2024/10/31/000204,SYARBANI ( 280133 ),Laki-Laki,Lama,2024 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+811,2024/10/31/000208,NURLAILA UMAR ( 410153 ),Perempuan,Lama,65 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+812,2024/10/31/000221,ABBAS ( 921109 ),Laki-Laki,Lama,45 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+813,2024/10/31/000232,M DAUD ( 367433 ),Laki-Laki,Lama,66 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+814,2024/10/31/000240,HASAN BASRI ZAKARIA ( 919981 ),Laki-Laki,Lama,47 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+815,2024/10/31/000269,MURSYIDAH ( 918097 ),Perempuan,Lama,51 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+816,2024/10/31/000278,MASRIADI ( 387243 ),Laki-Laki,Lama,57 Th,POLI PARU,Multidrug resistant tuberculosis (MDR TB) (U50.0)
+817,2024/10/31/000282,MURLINAWATI ( 917464 ),Laki-Laki,Lama,31 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+818,2024/10/31/000311,AMINAH ( 242376 ),Perempuan,Lama,57 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+819,2024/10/31/000330,ABDUL AZIZ. AR ( 290723 ),Laki-Laki,Lama,60 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+820,2024/10/31/000355,PUTRI SAFARATUN NAJWA ( 915337 ),Perempuan,Lama,11 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+821,2024/10/31/000356,PUTRI SAFARATUN NAJWA ( 915337 ),Perempuan,Lama,11 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+822,2024/10/31/000376,ABBAS IDRIS ( 916454 ),Laki-Laki,Lama,78 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+823,2024/10/31/000379,SAFRIADI ( 429516 ),Laki-Laki,Lama,42 Th,POLI PARU,"Tuberculosis of lung, confirmed by unspecified means (A15.3)"
+824,2024/10/31/000391,TIHABSAH ( 376804 ),Perempuan,Lama,54 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+825,2024/10/31/000394,JUWOIRIAH A WAHAB ( 920707 ),Perempuan,Lama,64 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"
+826,2024/10/31/000397,RAISUL AKKRAM ( 914325 ),Laki-Laki,Lama,5 Th,POLI PARU,"Tuberculosis of lung, confirmed by sputum microscopy with or without culture (A15.0)"
+827,2024/10/31/000463,YUSRIAH ( 122585 ),Perempuan,Lama,56 Th,POLI PARU,- (-)
+828,2024/10/31/000466,YUSRIAH ( 122585 ),Perempuan,Lama,56 Th,POLI PARU,- (-)
+829,2024/10/31/000470,CUT HASAN  ( 912949 ),Laki-Laki,Lama,50 Th,POLI PARU,- (-)
+830,2024/10/31/000478,ERIKA AULIA ( 922113 ),Perempuan,Lama,22 Th,POLI PARU,Sequelae of respiratory and unspecified tuberculosis (B90.9)
+831,2024/10/31/000512,CUT HASAN  ( 912949 ),Laki-Laki,Lama,50 Th,POLI PARU,"Bronchitis, not specified as acute or chronic (J40)"

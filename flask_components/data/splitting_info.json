@@ -1,0 +1,15 @@
+{
+  "total_data": 1160,
+  "train_size": 928,
+  "test_size": 232,
+  "train_ratio": 0.8,
+  "test_ratio": 0.2,
+  "train_period": {
+    "start": "2021-01-04",
+    "end": "2024-10-29"
+  },
+  "test_period": {
+    "start": "2024-10-30",
+    "end": "2025-10-24"
+  }
+}

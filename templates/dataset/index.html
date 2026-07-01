@@ -1,0 +1,722 @@
+{% extends "layouts/main_layout.html" %}
+
+{% block title %}Dataset - Prediksi Saham BRIS{% endblock %}
+
+{% block extra_css %}
+<style>
+    /* ── HERO OVERVIEW ── */
+    .dataset-overview {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        border-radius: 18px;
+        padding: 1.8rem 2rem;
+        margin-bottom: 1.5rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .dataset-overview::before {
+        content: '';
+        position: absolute;
+        top: -50px; right: -50px;
+        width: 180px; height: 180px;
+        background: rgba(255,255,255,0.06);
+        border-radius: 50%;
+    }
+
+    .dataset-overview::after {
+        content: '';
+        position: absolute;
+        bottom: -60px; left: -30px;
+        width: 150px; height: 150px;
+        background: rgba(255,255,255,0.04);
+        border-radius: 50%;
+    }
+
+    .overview-stat h3 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 2px;
+    }
+
+    .overview-stat p {
+        font-size: 0.82rem;
+        opacity: 0.82;
+        margin: 0;
+    }
+
+    /* ── STATS CARD ── */
+    .stats-card {
+        border-radius: 16px;
+        padding: 1.4rem;
+        background: white;
+        border: 1px solid #e8f0fe;
+        box-shadow: 0 4px 14px rgba(21,101,192,0.07);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        height: 100%;
+    }
+
+    .stats-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 24px rgba(21,101,192,0.12);
+    }
+
+    .stats-card h6 {
+        color: #1565C0;
+        font-weight: 700;
+        margin-bottom: 14px;
+        font-size: 0.9rem;
+    }
+
+    .stats-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 7px 0;
+        border-bottom: 1px solid #f0f4ff;
+        font-size: 0.84rem;
+    }
+
+    .stats-item:last-child { border-bottom: none; }
+    .stats-label { color: #6c757d; }
+    .stats-value { font-weight: 700; color: #0D1B2A; }
+
+    /* ── CARD ── */
+    .card {
+        border-radius: 16px;
+        border: none;
+        box-shadow: 0 4px 16px rgba(21,101,192,0.08);
+        transition: all 0.2s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(21,101,192,0.12);
+    }
+
+    /* ── TABEL DATASET ── */
+    .table-dataset thead th {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        font-size: 0.82rem;
+        font-weight: 600;
+        text-align: center;
+        vertical-align: middle;
+        border: none;
+        padding: 11px 10px;
+        white-space: nowrap;
+    }
+
+    .table-dataset tbody td {
+        text-align: center;
+        vertical-align: middle;
+        font-size: 0.84rem;
+        padding: 9px 10px;
+    }
+
+    .table-dataset tbody tr:hover { background: rgba(21,101,192,0.04); }
+
+    /* ── TABEL STATS KOLOM ── */
+    .table-stats thead th {
+        background: linear-gradient(135deg, #1565C0, #0D47A1);
+        color: white;
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-align: center;
+        vertical-align: middle;
+        border: none;
+        padding: 10px 8px;
+    }
+
+    .table-stats tbody td {
+        text-align: center;
+        vertical-align: middle;
+        font-size: 0.82rem;
+        padding: 8px;
+    }
+
+    .table-stats tbody tr:hover { background: rgba(21,101,192,0.04); }
+
+    /* ── BADGE HARGA ── */
+    .price-badge {
+        padding: 3px 10px;
+        border-radius: 10px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        display: inline-block;
+    }
+
+    .price-up {
+        background: rgba(76,175,80,0.12);
+        color: #2E7D32;
+        border: 1px solid rgba(76,175,80,0.3);
+    }
+
+    .price-down {
+        background: rgba(244,67,54,0.12);
+        color: #C62828;
+        border: 1px solid rgba(244,67,54,0.3);
+    }
+
+    .price-neutral {
+        background: rgba(21,101,192,0.10);
+        color: #1565C0;
+        border: 1px solid rgba(21,101,192,0.2);
+    }
+
+    /* ── METHOD BADGE ── */
+    .method-badge {
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        display: inline-block;
+    }
+
+    .badge-lstm {
+        background: rgba(21,101,192,0.1);
+        color: #1565C0;
+        border: 1px solid rgba(21,101,192,0.22);
+    }
+
+    .badge-prophet {
+        background: rgba(46,125,50,0.1);
+        color: #2E7D32;
+        border: 1px solid rgba(46,125,50,0.22);
+    }
+
+    /* ── INFO BOX ── */
+    .info-box {
+        background: rgba(21,101,192,0.05);
+        border: 1px solid rgba(21,101,192,0.15);
+        border-left: 4px solid #1565C0;
+        border-radius: 10px;
+        padding: 11px 15px;
+        font-size: 0.83rem;
+        color: #1565C0;
+    }
+
+    /* ── DATATABLES ── */
+    .dataTables_wrapper .dataTables_paginate { padding-top: 1rem; }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button {
+        padding: 0.4rem 0.7rem !important;
+        margin: 0 2px !important;
+        border-radius: 8px !important;
+        min-width: 36px !important;
+        text-align: center !important;
+        display: inline-block !important;
+        box-sizing: border-box !important;
+        font-size: 0.84rem !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+        background: #1565C0 !important;
+        color: white !important;
+        border: 1px solid #1565C0 !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button:hover:not(.current):not(.disabled) {
+        background: rgba(21,101,192,0.08) !important;
+        border: 1px solid #1565C0 !important;
+        color: #1565C0 !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .paginate_button.disabled {
+        opacity: 0.45;
+        cursor: not-allowed !important;
+    }
+
+    .dataTables_wrapper .dataTables_info  { padding-top: 1rem; font-size: 0.83rem; color: #6c757d; }
+    .dataTables_wrapper .dataTables_length { margin-bottom: 0.8rem; font-size: 0.83rem; }
+    .dataTables_wrapper .dataTables_filter { margin-bottom: 0.8rem; font-size: 0.83rem; }
+
+    /* ── ANIMASI ── */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0);    }
+    }
+
+    .anim-1 { animation: fadeInUp 0.5s ease-out 0.05s both; }
+    .anim-2 { animation: fadeInUp 0.5s ease-out 0.10s both; }
+    .anim-3 { animation: fadeInUp 0.5s ease-out 0.15s both; }
+    .anim-4 { animation: fadeInUp 0.5s ease-out 0.20s both; }
+    .anim-5 { animation: fadeInUp 0.5s ease-out 0.25s both; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="p-24">
+
+    <!-- ══════════════════════════════════════
+         PAGE TITLE
+    ══════════════════════════════════════ -->
+    <div class="card mb-20 anim-1">
+        <div class="card-body py-18 px-24">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-12">
+                <div>
+                    <h4 class="fw-bold mb-1">Dataset Saham BRIS</h4>
+                    <p class="text-muted mb-0" style="font-size:0.87rem">
+                        Data historis harga saham Bank Syariah Indonesia (BRIS.JK) dari Yahoo Finance ·
+                        Periode
+                        {{ dataset_info.period_start if dataset_info and dataset_info.period_start != '-' else '2021' }}
+                        –
+                        {{ dataset_info.period_end   if dataset_info and dataset_info.period_end   != '-' else '2025' }}
+                    </p>
+                </div>
+                <div class="d-flex gap-8 flex-wrap">
+                    <span class="method-badge badge-lstm">
+                        <i class="ph ph-brain me-1"></i>LSTM
+                    </span>
+                    <span class="method-badge badge-prophet">
+                        <i class="ph ph-trend-up me-1"></i>Prophet
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         OVERVIEW STATS
+    ══════════════════════════════════════ -->
+    <div class="dataset-overview anim-2">
+        <div class="row g-3" style="position:relative;z-index:1">
+
+            <div class="col-6 col-md-3 text-center overview-stat">
+                <h3>{{ dataset_info.total_rows if dataset_info and dataset_info.total_rows != '-' else '–' }}</h3>
+                <p>Total Baris Data</p>
+            </div>
+
+            <div class="col-6 col-md-3 text-center overview-stat">
+                <h3>{{ splitting_info.train_size if splitting_info and splitting_info.train_size != '-' else '–' }}</h3>
+                <p>Data Training (80%)</p>
+            </div>
+
+            <div class="col-6 col-md-3 text-center overview-stat">
+                <h3>{{ splitting_info.test_size if splitting_info and splitting_info.test_size != '-' else '–' }}</h3>
+                <p>Data Testing (20%)</p>
+            </div>
+
+            <div class="col-6 col-md-3 text-center overview-stat">
+                <h3>6</h3>
+                <p>Kolom (OHLCV + Date)</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 1: STATISTIK KOLOM + INFO SPLIT
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-20 anim-3">
+
+        <!-- Statistik Close Price -->
+        <div class="col-lg-4">
+            <div class="stats-card">
+                <h6><i class="ph ph-chart-line me-2"></i>Statistik Close Price</h6>
+                {% if dataset_info and dataset_info.close_stats %}
+                    {% set cs = dataset_info.close_stats %}
+                    <div class="stats-item">
+                        <span class="stats-label">Minimum</span>
+                        <span class="stats-value">
+                            {% if cs.min != '-' %}Rp {{ "{:,.0f}".format(cs.min) }}{% else %}–{% endif %}
+                        </span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Maximum</span>
+                        <span class="stats-value">
+                            {% if cs.max != '-' %}Rp {{ "{:,.0f}".format(cs.max) }}{% else %}–{% endif %}
+                        </span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Mean</span>
+                        <span class="stats-value">
+                            {% if cs.mean != '-' %}Rp {{ "{:,.0f}".format(cs.mean) }}{% else %}–{% endif %}
+                        </span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Std Dev</span>
+                        <span class="stats-value">
+                            {% if cs.std != '-' %}Rp {{ "{:,.0f}".format(cs.std) }}{% else %}–{% endif %}
+                        </span>
+                    </div>
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">
+                        Data belum tersedia. Jalankan notebook terlebih dahulu.
+                    </p>
+                {% endif %}
+
+                <h6 class="mt-16"><i class="ph ph-calendar me-2"></i>Periode Data</h6>
+                <div class="stats-item">
+                    <span class="stats-label">Awal</span>
+                    <span class="stats-value">
+                        {{ dataset_info.period_start if dataset_info and dataset_info.period_start != '-' else '–' }}
+                    </span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Akhir</span>
+                    <span class="stats-value">
+                        {{ dataset_info.period_end if dataset_info and dataset_info.period_end != '-' else '–' }}
+                    </span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Sumber</span>
+                    <span class="stats-value">Yahoo Finance</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Ticker</span>
+                    <span class="stats-value">BRIS.JK</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Target Prediksi</span>
+                    <span class="stats-value">Close Price</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Kolom Dataset -->
+        <div class="col-lg-4">
+            <div class="stats-card">
+                <h6><i class="ph ph-columns me-2"></i>Kolom Dataset</h6>
+                {% if dataset_info and dataset_info.columns %}
+                    {% for col in dataset_info.columns %}
+                        <div class="stats-item">
+                            <span class="stats-label">{{ col }}</span>
+                            <span class="stats-value" style="font-size:0.78rem">
+                                {% if col == 'Date' %}Tanggal perdagangan
+                                {% elif col == 'Open' %}Harga pembukaan
+                                {% elif col == 'High' %}Harga tertinggi
+                                {% elif col == 'Low' %}Harga terendah
+                                {% elif col == 'Close' %}Harga penutupan ★
+                                {% elif col == 'Volume' %}Volume perdagangan
+                                {% else %}–{% endif %}
+                            </span>
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    {% for col, desc in [
+                        ('Date',   'Tanggal perdagangan'),
+                        ('Open',   'Harga pembukaan'),
+                        ('High',   'Harga tertinggi'),
+                        ('Low',    'Harga terendah'),
+                        ('Close',  'Harga penutupan ★'),
+                        ('Volume', 'Volume perdagangan')
+                    ] %}
+                        <div class="stats-item">
+                            <span class="stats-label">{{ col }}</span>
+                            <span class="stats-value" style="font-size:0.78rem">{{ desc }}</span>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+
+                <div class="info-box mt-14">
+                    <i class="ph ph-star me-1"></i>
+                    Kolom <strong>Close</strong> digunakan sebagai target prediksi oleh LSTM dan Prophet.
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Data Splitting -->
+        <div class="col-lg-4">
+            <div class="stats-card">
+                <h6><i class="ph ph-scissors me-2"></i>Pembagian Data</h6>
+
+                {% if splitting_info and splitting_info.train_size != '-' %}
+                    <div class="stats-item">
+                        <span class="stats-label">Rasio</span>
+                        <span class="stats-value">80% Training / 20% Testing</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Total Data</span>
+                        <span class="stats-value">{{ splitting_info.total_data if splitting_info.total_data else '–' }}</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Training</span>
+                        <span class="stats-value" style="color:#1565C0">{{ splitting_info.train_size }} baris</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Training mulai</span>
+                        <span class="stats-value">{{ splitting_info.train_period.start if splitting_info.train_period else '–' }}</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Training selesai</span>
+                        <span class="stats-value">{{ splitting_info.train_period.end if splitting_info.train_period else '–' }}</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Testing</span>
+                        <span class="stats-value" style="color:#E65100">{{ splitting_info.test_size }} baris</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Testing mulai</span>
+                        <span class="stats-value">{{ splitting_info.test_period.start if splitting_info.test_period else '–' }}</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Testing selesai</span>
+                        <span class="stats-value">{{ splitting_info.test_period.end if splitting_info.test_period else '–' }}</span>
+                    </div>
+                {% else %}
+                    <p class="text-muted" style="font-size:0.83rem">
+                        Data splitting belum tersedia. Jalankan Cell 6 notebook.
+                    </p>
+                {% endif %}
+
+                <h6 class="mt-16"><i class="ph ph-brain me-2"></i>Preprocessing LSTM</h6>
+                <div class="stats-item">
+                    <span class="stats-label">Normalisasi</span>
+                    <span class="stats-value">MinMaxScaler (0–1)</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Lookback Window</span>
+                    <span class="stats-value">60 hari</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-label">Input Shape</span>
+                    <span class="stats-value">[samples, 60, 1]</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BARIS 2: MISSING VALUES + DISTRIBUSI TAHUN
+    ══════════════════════════════════════ -->
+    <div class="row gy-4 mb-20 anim-4">
+
+        <!-- Missing Values -->
+        <div class="col-lg-5">
+            <div class="card h-100">
+                <div class="card-body p-20">
+                    <h6 class="fw-bold mb-14" style="color:#0D1B2A;font-size:0.9rem">
+                        <i class="ph ph-check-circle me-2" style="color:#4CAF50"></i>Kualitas Data
+                    </h6>
+
+                    {% if dataset_info and dataset_info.missing_values %}
+                        {% set has_missing = dataset_info.missing_values.values()|list|select('>', 0)|list|length > 0 %}
+                        {% if not has_missing %}
+                            <div style="background:rgba(76,175,80,0.08);border:1px solid rgba(76,175,80,0.2);border-radius:12px;padding:14px;text-align:center;margin-bottom:14px">
+                                <i class="ph ph-check-circle" style="font-size:2rem;color:#4CAF50"></i>
+                                <p class="fw-bold mb-0 mt-6" style="color:#2E7D32;font-size:0.9rem">Tidak ada missing values</p>
+                                <p class="mb-0" style="font-size:0.78rem;color:#6c757d">Semua kolom lengkap</p>
+                            </div>
+                        {% endif %}
+
+                        <div class="table-responsive">
+                            <table class="table table-sm mb-0 table-stats">
+                                <thead>
+                                    <tr>
+                                        <th>Kolom</th>
+                                        <th>Missing</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for col, val in dataset_info.missing_values.items() %}
+                                        <tr>
+                                            <td style="text-align:left;font-weight:600">{{ col }}</td>
+                                            <td>{{ val }}</td>
+                                            <td>
+                                                {% if val == 0 %}
+                                                    <span style="background:rgba(76,175,80,0.12);color:#2E7D32;border:1px solid rgba(76,175,80,0.3);border-radius:8px;padding:2px 8px;font-size:0.75rem;font-weight:700">
+                                                        ✓ Lengkap
+                                                    </span>
+                                                {% else %}
+                                                    <span style="background:rgba(244,67,54,0.12);color:#C62828;border:1px solid rgba(244,67,54,0.3);border-radius:8px;padding:2px 8px;font-size:0.75rem;font-weight:700">
+                                                        ✗ {{ val }} kosong
+                                                    </span>
+                                                {% endif %}
+                                            </td>
+                                        </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    {% else %}
+                        <p class="text-muted" style="font-size:0.83rem">
+                            Data belum tersedia. Jalankan notebook terlebih dahulu.
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Distribusi per tahun -->
+        <div class="col-lg-7">
+            <div class="card h-100">
+                <div class="card-body p-20">
+                    <h6 class="fw-bold mb-14" style="color:#0D1B2A;font-size:0.9rem">
+                        <i class="ph ph-calendar me-2"></i>Distribusi Data per Tahun
+                    </h6>
+
+                    {% if dataset_info and dataset_info.period_start != '-' %}
+                        {% set years = [2021, 2022, 2023, 2024, 2025] %}
+                        {% for yr in years %}
+                            <div style="margin-bottom:14px">
+                                <div class="d-flex justify-content-between mb-4" style="font-size:0.83rem">
+                                    <span class="fw-bold">{{ yr }}</span>
+                                    <span style="color:#6c757d">± {{ 240 if yr < 2025 else 200 }} hari perdagangan</span>
+                                </div>
+                                <div style="background:#e9ecef;border-radius:6px;height:7px;overflow:hidden">
+                                    <div style="
+                                        width:{{ 95 if yr < 2025 else 80 }}%;
+                                        height:100%;
+                                        background:{{ '#1565C0' if loop.index == 1 else '#1976D2' if loop.index == 2 else '#1E88E5' if loop.index == 3 else '#42A5F5' if loop.index == 4 else '#90CAF9' }};
+                                        border-radius:6px;
+                                        transition:width 0.8s ease;
+                                    "></div>
+                                </div>
+                            </div>
+                        {% endfor %}
+
+                        <div class="info-box mt-14">
+                            <i class="ph ph-info me-2"></i>
+                            Hanya hari perdagangan bursa (Senin–Jumat) yang tercatat. Hari libur nasional dan weekend dikecualikan.
+                        </div>
+                    {% else %}
+                        <p class="text-muted" style="font-size:0.83rem">
+                            Data belum tersedia. Jalankan notebook terlebih dahulu.
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TABEL DATASET LENGKAP
+    ══════════════════════════════════════ -->
+    <div class="card anim-5">
+        <div class="card-body p-24">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-12 mb-18">
+                <div>
+                    <h5 class="fw-bold mb-1" style="color:#0D1B2A">
+                        <i class="ph ph-table me-2"></i>Data Historis Lengkap
+                    </h5>
+                    <p class="text-muted mb-0" style="font-size:0.82rem">
+                        BRIS.JK · Close Price · Perubahan harian
+                    </p>
+                </div>
+                <div class="d-flex gap-8 flex-wrap align-items-center">
+                    <span style="font-size:0.78rem;color:#6c757d">
+                        <i class="ph ph-download me-1"></i>
+                        Sumber: <strong>Yahoo Finance API</strong>
+                    </span>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table id="datasetTable" class="table table-hover table-dataset">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Tanggal</th>
+                            <th>Open (IDR)</th>
+                            <th>High (IDR)</th>
+                            <th>Low (IDR)</th>
+                            <th>Close (IDR)</th>
+                            <th>Volume</th>
+                            <th>Perubahan</th>
+                            <th>Set</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if datasets %}
+                            {% for row in datasets %}
+                                {% set prev_close = datasets[loop.index0 - 1].Close if loop.index0 > 0 else row.Close %}
+                                {% set change = row.Close - prev_close %}
+                                {% set change_pct = (change / prev_close * 100) if prev_close != 0 else 0 %}
+                                <tr>
+                                    <td>{{ loop.index }}</td>
+                                    <td style="white-space:nowrap;font-weight:600">
+                                        {{ row.Date if row.Date is string else row.Date.strftime('%d %b %Y') }}
+                                    </td>
+                                    <td>{{ "{:,.0f}".format(row.Open) }}</td>
+                                    <td>{{ "{:,.0f}".format(row.High) }}</td>
+                                    <td>{{ "{:,.0f}".format(row.Low) }}</td>
+                                    <td><strong>{{ "{:,.0f}".format(row.Close) }}</strong></td>
+                                    <td>{{ "{:,.0f}".format(row.Volume) }}</td>
+                                    <td>
+                                        {% if loop.index0 == 0 %}
+                                            <span class="price-badge price-neutral">–</span>
+                                        {% elif change > 0 %}
+                                            <span class="price-badge price-up">
+                                                ▲ {{ "{:+,.0f}".format(change) }} ({{ "{:+.2f}".format(change_pct) }}%)
+                                            </span>
+                                        {% elif change < 0 %}
+                                            <span class="price-badge price-down">
+                                                ▼ {{ "{:,.0f}".format(change) }} ({{ "{:.2f}".format(change_pct) }}%)
+                                            </span>
+                                        {% else %}
+                                            <span class="price-badge price-neutral">0 (0.00%)</span>
+                                        {% endif %}
+                                    </td>
+                                    <td>
+                                        {% if row.split_set is defined %}
+                                            {% if row.split_set == 'training' %}
+                                                <span style="background:rgba(21,101,192,0.1);color:#1565C0;border:1px solid rgba(21,101,192,0.2);border-radius:8px;padding:2px 8px;font-size:0.73rem;font-weight:700">
+                                                    Train
+                                                </span>
+                                            {% else %}
+                                                <span style="background:rgba(230,81,0,0.1);color:#E65100;border:1px solid rgba(230,81,0,0.2);border-radius:8px;padding:2px 8px;font-size:0.73rem;font-weight:700">
+                                                    Test
+                                                </span>
+                                            {% endif %}
+                                        {% else %}
+                                            <span style="color:#ccc;font-size:0.78rem">–</span>
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                            {% endfor %}
+                        {% else %}
+                            <tr>
+                                <td colspan="9" class="text-center py-5">
+                                    <i class="ph ph-database" style="font-size:2.5rem;color:#BBDEFB;display:block;margin-bottom:12px"></i>
+                                    <strong style="color:#6c757d">Data belum tersedia</strong>
+                                    <p class="text-muted mt-4 mb-0" style="font-size:0.82rem">
+                                        Jalankan notebook <code>train.ipynb</code> untuk memuat dataset dari Yahoo Finance.
+                                    </p>
+                                </td>
+                            </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div><!-- end p-24 -->
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    $(document).ready(function () {
+        $('#datasetTable').DataTable({
+            pageLength: 25,
+            order: [[0, 'asc']],
+            language: {
+                search: "Cari:",
+                lengthMenu: "Tampilkan _MENU_ data",
+                info: "Menampilkan _START_ – _END_ dari _TOTAL_ data",
+                infoEmpty: "Tidak ada data",
+                infoFiltered: "(difilter dari _MAX_ data)",
+                zeroRecords: "Tidak ada data yang cocok",
+                paginate: {
+                    first    : "&laquo;",
+                    last     : "&raquo;",
+                    next     : "&rsaquo;",
+                    previous : "&lsaquo;"
+                }
+            },
+            columnDefs: [
+                { targets: [7, 8], orderable: false }
+            ]
+        });
+
+        // Auto-hide flash messages
+        setTimeout(function () {
+            $('.alert').fadeOut('slow');
+        }, 5000);
+    });
+</script>
+{% endblock %}
